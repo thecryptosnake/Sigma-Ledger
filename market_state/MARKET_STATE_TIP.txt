@@ -1,9 +1,9 @@
 Sigma Risk Intelligence -- Market-State regime-call commitment
 feed:               market_state
 constants_version:  ms-2
-asof:               2026-12-04
-n_rows:             38
-tip_sha256:         2bf25f469164e7757368325b6a948a500f7fa7d04781bb83075645a69beda168
+asof:               2026-12-05
+n_rows:             39
+tip_sha256:         58d1d774058ef0f370d6f18905a961046954ded33da1c49b45eb534b210c5193
 
 This SHA-256 is the head of the market-state feed's hash chain; it
 commits to the entire regime-call history (one row per trading day).
