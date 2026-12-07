@@ -1,7 +1,7 @@
 Sigma Risk Intelligence -- Market-State regime-call commitment
 feed:               market_state
 constants_version:  ms-2
-asof:               2026-12-06
+asof:               2026-12-07
 n_rows:             39
 tip_sha256:         58d1d774058ef0f370d6f18905a961046954ded33da1c49b45eb534b210c5193
 
