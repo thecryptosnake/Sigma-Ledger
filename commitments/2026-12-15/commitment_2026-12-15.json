@@ -1,0 +1,36 @@
+{
+ "anchor": {
+  "calendars": [
+   "https://a.pool.opentimestamps.org",
+   "https://b.pool.opentimestamps.org",
+   "https://a.pool.eternitywall.com",
+   "https://ots.btc.catallaxy.com"
+  ],
+  "method": "opentimestamps-bitcoin",
+  "note": "pending Bitcoin confirmation; upgrade+verify with any OTS verifier",
+  "ots_file": "COMMITMENT.txt.ots",
+  "stamped_at_utc": "2026-12-15T02:02:27.506442+00:00",
+  "status": "pending"
+ },
+ "asof": "2026-12-15",
+ "chain_index": 19,
+ "header": {
+  "horizons": [
+   "1m",
+   "3m",
+   "6m",
+   "1y",
+   "2y"
+  ],
+  "universe_size": 504,
+  "universe_version": "sp500_v1",
+  "vix_at_generation": 24.61
+ },
+ "merkle_root": "a7ea7f5b99722c0fa4ca285f0f29f1fa35c5cf01b30ec58cffef4f309ce0aac0",
+ "n_leaves": 2505,
+ "n_skipped": 3,
+ "prev_commitment": "00571548a85cdc5169421a6e63fd3907e22ad3b5156bbd8cad994ef42561c6da",
+ "schema": "sigma-public-commitment-1",
+ "sealed_anchor_gap_days": 0,
+ "sealed_at_utc": "2026-12-15T02:02:23.407468+00:00"
+}
