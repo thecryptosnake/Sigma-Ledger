@@ -1,0 +1,5856 @@
+{
+ "asof": "2026-09-02",
+ "chain_index": 6,
+ "commitment_file": "commitments/2026-09-02/commitment_2026-09-02.json",
+ "grading_convention": "series-internal basis per public CALIBRATION_PROTOCOL.md s2: anchor bar = last close strictly before asof; split/dividend-invariant",
+ "horizon": "3m",
+ "merkle_root": "7278ef07ca5e626cbd86106086a1996235cd951478e2152931d87b9edd441145",
+ "n_leaves_total_in_seal": 400,
+ "n_revealed": 80,
+ "note": "leaf + merkle_proof are covered by the Bitcoin-anchored commitment (verify.py --reveal). grade + rollup are our measurement annotation, NOT covered by the commitment -- recompute them from any adjusted price series using the revealed bands (CALIBRATION_PROTOCOL.md section 2). All leaves of the matured horizon are revealed; unresolved grades are counted, never dropped.",
+ "revealed_at_utc": "2026-12-16T01:39:38.045688+00:00",
+ "reveals": [
+  {
+   "grade": {
+    "anchor_bar_price": 103.39,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -42.61,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 43.0,
+    "realized_pct": -58.41,
+    "ticker": "AAOI"
+   },
+   "leaf": {
+    "anchor_price": "103.3900",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-43.7000",
+    "p5": "-69.4000",
+    "p50": "-15.8000",
+    "p75": "25.9000",
+    "p95": "131.9000",
+    "prob_positive": "38.5000",
+    "ticker": "AAOI"
+   },
+   "leaf_hash": "c2b7c7fe5a088a09e1061aa1644d2759d93cef98e1cc920c7f19fce9d108de82",
+   "merkle_proof": [
+    {
+     "hash": "c3a50be2c990c3c904771dd6abcd3d42845944918dff393255b3a75b13972698",
+     "side": "right"
+    },
+    {
+     "hash": "2080b755bb96aa89cfd40584f2bbd89c3c2932d482f42912b5b6513e379d5133",
+     "side": "left"
+    },
+    {
+     "hash": "323ddbf41d020503bf231035ad6786aa584f8f0448e89b85da427b2a2cc1bd6e",
+     "side": "right"
+    },
+    {
+     "hash": "e52c6909e87706966861afce7617e76d3e1882642e3a1806cded48c33956ce9e",
+     "side": "left"
+    },
+    {
+     "hash": "7edc0c2fcb2b64960fd12a23e489bb01853d7cbe83b0ce10accbcced225ba37d",
+     "side": "left"
+    },
+    {
+     "hash": "b4904a6ab5d97709bdb2e0e3655b27a18f8d979a6993de9c504af55b6cde14cb",
+     "side": "right"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 324.8828,
+    "anchor_drift_pct": -0.08,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 6.52,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 350.95,
+    "realized_pct": 8.02,
+    "ticker": "AAPL"
+   },
+   "leaf": {
+    "anchor_price": "325.1300",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-5.2000",
+    "p5": "-14.9000",
+    "p50": "1.5000",
+    "p75": "8.7000",
+    "p95": "21.1000",
+    "prob_positive": "55.9000",
+    "ticker": "AAPL"
+   },
+   "leaf_hash": "56a15353a923c2747c513c3b6d61a7b44f93923295f8b837369b33583cfdbece",
+   "merkle_proof": [
+    {
+     "hash": "5751a431408cb35e63f9ced60e0da986d0a5eb02778141525edb0de36697c3cb",
+     "side": "right"
+    },
+    {
+     "hash": "319e00c4cf343371c86068c78a3a9d6767dec09b3f638aff763d7a86335a10e0",
+     "side": "left"
+    },
+    {
+     "hash": "7deb77162766dacac20f4159d86dada9fa928bcaaa4b8f1d80013a2237772c75",
+     "side": "left"
+    },
+    {
+     "hash": "6d9bd5f66d6e114f7efc1866a7c27ae1fba44bf5341f6e17c0bc3ba59d6df984",
+     "side": "left"
+    },
+    {
+     "hash": "9ec60dbf9fd4f9463584f5391a4f77fc9a80e44a31d349458d0a8bfb41500c99",
+     "side": "left"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 353.3742,
+    "anchor_drift_pct": -0.32,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -1.48,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 350.6331,
+    "realized_pct": -0.78,
+    "ticker": "ADI"
+   },
+   "leaf": {
+    "anchor_price": "354.5200",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-8.6000",
+    "p5": "-21.1000",
+    "p50": "0.7000",
+    "p75": "10.9000",
+    "p95": "28.5000",
+    "prob_positive": "51.9000",
+    "ticker": "ADI"
+   },
+   "leaf_hash": "f07b1fdf71c14868f0e38b7b263f7bc25aab934e1868df32ba3a746a914e45c0",
+   "merkle_proof": [
+    {
+     "hash": "f0c5375a885580665449d765949cfd34ea4da846171b632ecc3ab3fc5b46772f",
+     "side": "right"
+    },
+    {
+     "hash": "aea16f5fcbbc06ae5e6f0c319d1366105cde464791d27eaf8a7653abdc394096",
+     "side": "left"
+    },
+    {
+     "hash": "397f1d823f207c7cbc530d64122257e2347be8a8753c5342babc40fede310015",
+     "side": "left"
+    },
+    {
+     "hash": "792ea7995f211eb7454c5a46a54fe7b8b1d9ffbb71f629cea4d71ec03faeff89",
+     "side": "right"
+    },
+    {
+     "hash": "424a5592bbb915b42c58d0d2e917242889d47f3fdf976b29d8000d058a60f372",
+     "side": "left"
+    },
+    {
+     "hash": "1a01d00ecaaeed2509d8949aed088733736fb6bf169fcd5e1fb4e98cd23d7925",
+     "side": "left"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 10.34,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 9.49,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 10.97,
+    "realized_pct": 6.09,
+    "ticker": "AI"
+   },
+   "leaf": {
+    "anchor_price": "10.3400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-21.5000",
+    "p5": "-43.1000",
+    "p50": "-3.4000",
+    "p75": "18.8000",
+    "p95": "63.7000",
+    "prob_positive": "45.5000",
+    "ticker": "AI"
+   },
+   "leaf_hash": "fb342e1f8fd513b10fe7d8f7ccf313f657b672f63cd3caa871cae8c0315268f0",
+   "merkle_proof": [
+    {
+     "hash": "faf1b87b52d17297c7fb2dfc38582fc546853e409f14e39832a8efb1052654ff",
+     "side": "left"
+    },
+    {
+     "hash": "1aaca567407963db4c4c31e7d5f86b5a6f320bce75244658a3f71e2eea0fbde8",
+     "side": "left"
+    },
+    {
+     "hash": "45e6181e4eec48f4a1d8d88d2d71f2eca060759610e9b6bfb718676607c72beb",
+     "side": "right"
+    },
+    {
+     "hash": "e9da51ba250ee8b43411aced2a764a4b8b84927672610d7ebc56ef7bee782af9",
+     "side": "left"
+    },
+    {
+     "hash": "e2014af064c982c5615c868e33f7b8cd01af722f84fe810d28f44eb31295e617",
+     "side": "left"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 279.91,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -18.85,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 207.54,
+    "realized_pct": -25.85,
+    "ticker": "ALAB"
+   },
+   "leaf": {
+    "anchor_price": "279.9100",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-29.6000",
+    "p5": "-53.8000",
+    "p50": "-7.0000",
+    "p75": "23.0000",
+    "p95": "87.3000",
+    "prob_positive": "43.0000",
+    "ticker": "ALAB"
+   },
+   "leaf_hash": "86e63554b9e0b80ea4d8d58e8bdbad0131acd4d2ffaee3579aa6ab1ebb38f708",
+   "merkle_proof": [
+    {
+     "hash": "857e5bd2291a46e4c8bfe4286951ef9b58e098e59aa548ec7f4a8606afd3b5a2",
+     "side": "left"
+    },
+    {
+     "hash": "7ca8d8ed929834f72c2a7696d46c24ddf530bfb6c57a365577cce7017fa298f7",
+     "side": "left"
+    },
+    {
+     "hash": "b76aff6f90e173ceab9e37327045a781ec43d0d43a256a1afd0dfad608d1467d",
+     "side": "left"
+    },
+    {
+     "hash": "a3fa7dcf54f7be56b3ede9413387716b1003418b0bb9bf45b7df4f1eaaa3fc15",
+     "side": "right"
+    },
+    {
+     "hash": "eadcca1e1196a05452e4c6757e670b0450007b2d35cefe4a8daaabca4e3ef446",
+     "side": "right"
+    },
+    {
+     "hash": "f364a90b383c4de7637759d3d722db26993a2d790c246e60d9e7ae07810345f1",
+     "side": "right"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 441.1601,
+    "anchor_drift_pct": -0.16,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -23.12,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 331.23,
+    "realized_pct": -24.92,
+    "ticker": "AMAT"
+   },
+   "leaf": {
+    "anchor_price": "441.8500",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-17.4000",
+    "p5": "-37.0000",
+    "p50": "-1.8000",
+    "p75": "16.8000",
+    "p95": "52.9000",
+    "prob_positive": "47.2000",
+    "ticker": "AMAT"
+   },
+   "leaf_hash": "0990984efba623e9bab1f3e5a22ff6a8405b6296a81573a7ee74c4f4c4918450",
+   "merkle_proof": [
+    {
+     "hash": "09024e7767afa42149be36f96629b85b27c33af7e577c6aeb633db1ab63cdee8",
+     "side": "left"
+    },
+    {
+     "hash": "63ac5fb12ba62c004dcc6218a6244e4347b56ee1724ff778e0acf65365d87e96",
+     "side": "right"
+    },
+    {
+     "hash": "6c33dab1eaa1700b9f598dddc88fffc1f368da3757010971ed4b0b719c240ba7",
+     "side": "left"
+    },
+    {
+     "hash": "a3d8d6df9d60e7980231fdb84099442ca6fb33de37e3f08d02d14b1bf912f64d",
+     "side": "left"
+    },
+    {
+     "hash": "9b29400be0f0b7bdf8a4648d524bef06adb49cb1f66b93a510c1ffea4501c556",
+     "side": "right"
+    },
+    {
+     "hash": "394e6e610801374f9b10621c58c97e7181a7ab43e68b19a7893fe42efdf7c0b8",
+     "side": "right"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 459.61,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -2.3,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 457.75,
+    "realized_pct": -0.4,
+    "ticker": "AMD"
+   },
+   "leaf": {
+    "anchor_price": "459.6100",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-16.0000",
+    "p5": "-38.0000",
+    "p50": "1.9000",
+    "p75": "23.9000",
+    "p95": "81.2000",
+    "prob_positive": "52.7000",
+    "ticker": "AMD"
+   },
+   "leaf_hash": "e4a669ad8f42583488516e00b05a073b39aa45bb0ba5c3189c3165561a5f64bd",
+   "merkle_proof": [
+    {
+     "hash": "e4ccdd9a6c7cf7ce9f88bbe4c1c77082d0105b59175cdf0c41534e7283218cb6",
+     "side": "right"
+    },
+    {
+     "hash": "2ffb17f00aff855585a9682c407c845e0ab1b53df849ea670454ea1e74752d93",
+     "side": "left"
+    },
+    {
+     "hash": "0e4857a77079629d008b904ddd07cba55e53624af9a1086236dd18ef59c69ecf",
+     "side": "left"
+    },
+    {
+     "hash": "4f52e563ae61828b71a1609a89a7ddda87220d707776043527f1487a611afba3",
+     "side": "right"
+    },
+    {
+     "hash": "859bbf3f0e5fe5eece4be72fd43b84a8ae622ddc624b355249c7668276d83254",
+     "side": "left"
+    },
+    {
+     "hash": "e1dc7918aada4bf2a2e44fe67c16640457798103e114637de62dde360c8ae8bb",
+     "side": "right"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 254.92,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 1.26,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 262.47,
+    "realized_pct": 2.96,
+    "ticker": "AMZN"
+   },
+   "leaf": {
+    "anchor_price": "254.9200",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-9.3000",
+    "p5": "-24.3000",
+    "p50": "1.7000",
+    "p75": "14.0000",
+    "p95": "36.6000",
+    "prob_positive": "53.9000",
+    "ticker": "AMZN"
+   },
+   "leaf_hash": "4369c0160e2d54d9f6883904d8a20f2e6ae458c0cbb1b77c74888b8008a7d57d",
+   "merkle_proof": [
+    {
+     "hash": "444c8ae8867431a8714e481fa378a3b921d60fc18a1c981f46d2687b2a2c3238",
+     "side": "right"
+    },
+    {
+     "hash": "e919a377b36039b09136fa759c17ab8dafa11ec280fc0ccbf9e294ade8aa5456",
+     "side": "right"
+    },
+    {
+     "hash": "6c880d0b815676e33ed0f01f502b317e675c69681ac81e9ec2447db088e3be7f",
+     "side": "right"
+    },
+    {
+     "hash": "09f294d397236955f8041af7d3579fda97a4a9fbf5fef4ba220d6255f8064573",
+     "side": "right"
+    },
+    {
+     "hash": "5af8cfde95ff0212e71cea8b821ab9ffd22d4bc56e72d9f807066ecefaa5fe69",
+     "side": "right"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 189.26,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 3.68,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 198.88,
+    "realized_pct": 5.08,
+    "ticker": "ANET"
+   },
+   "leaf": {
+    "anchor_price": "189.2600",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-14.3000",
+    "p5": "-33.4000",
+    "p50": "1.4000",
+    "p75": "20.0000",
+    "p95": "64.9000",
+    "prob_positive": "52.1000",
+    "ticker": "ANET"
+   },
+   "leaf_hash": "bd0df8be673ab396334d35adf3b4b0e396b6cb740689e3df813d60939995c040",
+   "merkle_proof": [
+    {
+     "hash": "bca08c27c9b9b77f8c83fec2a21696f3eb8f5b2e45ab3a20f8b3c7c505b106d8",
+     "side": "left"
+    },
+    {
+     "hash": "21901c854b0ec927ef1a10d535df464a31e38a2a606ea6abbed9851fbef03411",
+     "side": "right"
+    },
+    {
+     "hash": "a6bc12bc30580c76bcb425104bfee13c93778d44df5d0b9c40c9653c6bab49dc",
+     "side": "right"
+    },
+    {
+     "hash": "d5541576211e1f4f1f699a5304c573674190dca9d638e09517eb0d7a6a872307",
+     "side": "right"
+    },
+    {
+     "hash": "7edc0c2fcb2b64960fd12a23e489bb01853d7cbe83b0ce10accbcced225ba37d",
+     "side": "left"
+    },
+    {
+     "hash": "b4904a6ab5d97709bdb2e0e3655b27a18f8d979a6993de9c504af55b6cde14cb",
+     "side": "right"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 311.74,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": false,
+    "below_p95": true,
+    "bias_vs_p50": 33.09,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 422.37,
+    "realized_pct": 35.49,
+    "ticker": "APP"
+   },
+   "leaf": {
+    "anchor_price": "311.7400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-14.7000",
+    "p5": "-35.8000",
+    "p50": "2.4000",
+    "p75": "23.1000",
+    "p95": "75.6000",
+    "prob_positive": "53.6000",
+    "ticker": "APP"
+   },
+   "leaf_hash": "fac0f13e214e3c7e32fba2ca9c059cb7a7cf486f18607f96c0808158a365dd56",
+   "merkle_proof": [
+    {
+     "hash": "fad86aeaccee19a7fb0b1a2766a4c4e91465e91d85237546436734bc3e20079f",
+     "side": "right"
+    },
+    {
+     "hash": "893b4e8d93bb679ed890b8100e02a37cdc70fae82f267bf17b019c8af9f2536d",
+     "side": "right"
+    },
+    {
+     "hash": "45e6181e4eec48f4a1d8d88d2d71f2eca060759610e9b6bfb718676607c72beb",
+     "side": "right"
+    },
+    {
+     "hash": "e9da51ba250ee8b43411aced2a764a4b8b84927672610d7ebc56ef7bee782af9",
+     "side": "left"
+    },
+    {
+     "hash": "e2014af064c982c5615c868e33f7b8cd01af722f84fe810d28f44eb31295e617",
+     "side": "left"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 234.82,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -21.88,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 173.82,
+    "realized_pct": -25.98,
+    "ticker": "ARM"
+   },
+   "leaf": {
+    "anchor_price": "234.8200",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-25.0000",
+    "p5": "-48.9000",
+    "p50": "-4.1000",
+    "p75": "22.8000",
+    "p95": "98.7000",
+    "prob_positive": "45.5000",
+    "ticker": "ARM"
+   },
+   "leaf_hash": "58f283757185d7c9da288291d8d6d66ed6a4fafc1a62d6d1e3ffa6a54fdc47db",
+   "merkle_proof": [
+    {
+     "hash": "57be80305045563a96188a83b6a2e549557456d7ff6d2cf216606ce2f9973ada",
+     "side": "left"
+    },
+    {
+     "hash": "12b790bb495ae613b0ffc515b4a3570b1d1022d302d43c9f1bf3b3afd0b0c8b1",
+     "side": "right"
+    },
+    {
+     "hash": "3327b8f3c32ef52d25a465e405260388eefa928af77b3a6655321ec415fb92ed",
+     "side": "right"
+    },
+    {
+     "hash": "4104a1a9b00536e90e9359a2948db3f25809aa63b7d3fd5ca0e15f4ee0dfde22",
+     "side": "right"
+    },
+    {
+     "hash": "2d537ef7eec972ad4242b3e18c37c24806ebbf7bd15d3530781b1d38b06d3f3b",
+     "side": "right"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 1663.009,
+    "anchor_drift_pct": -0.13,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -21.34,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 1311.45,
+    "realized_pct": -21.14,
+    "ticker": "ASML"
+   },
+   "leaf": {
+    "anchor_price": "1665.1400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-10.9000",
+    "p5": "-25.3000",
+    "p50": "0.2000",
+    "p75": "12.6000",
+    "p95": "34.3000",
+    "prob_positive": "50.4000",
+    "ticker": "ASML"
+   },
+   "leaf_hash": "d3aef66e8a48bda7c18641f561aa3bc39a7b29f9ea87c787cda2b6947c0554e4",
+   "merkle_proof": [
+    {
+     "hash": "d4270baae42b421b7da1d9cc724ac5c3bb980dc1dab2ea1d4ec1a7f0612da913",
+     "side": "right"
+    },
+    {
+     "hash": "cbd1728ba06e22efa31e56ea0950b05e3688a2fd4fdef77ed93218dfa921af6b",
+     "side": "left"
+    },
+    {
+     "hash": "66653eccc6a0d3bfb65e1920da46ede487be856710e8b5badfb173507bcf420d",
+     "side": "left"
+    },
+    {
+     "hash": "65dedb47d2a1bf28b888bbd311a301b4a8b264c4bf9d55e749770ec061179f7e",
+     "side": "right"
+    },
+    {
+     "hash": "06f721bc05fd8cced0a58028fcb87236a48fad6e15df8f4d90aa3e1091ac4c79",
+     "side": "left"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 55.8,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -40.9,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 30.13,
+    "realized_pct": -46.0,
+    "ticker": "ASTS"
+   },
+   "leaf": {
+    "anchor_price": "55.8000",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-25.8000",
+    "p5": "-48.8000",
+    "p50": "-5.1000",
+    "p75": "21.4000",
+    "p95": "75.9000",
+    "prob_positive": "44.4000",
+    "ticker": "ASTS"
+   },
+   "leaf_hash": "94ba201292683073664a8cc85064acce404e3b3dd20236ebffe079a77922f9e4",
+   "merkle_proof": [
+    {
+     "hash": "95169208e4fcb5dc3368c440df56acad0d50aa5e320b4679d052ffaf6331c1f7",
+     "side": "right"
+    },
+    {
+     "hash": "b3e15b3097f9f2ca89b71b2c9367203ae7f3cb07d1481785538af29f9e797263",
+     "side": "right"
+    },
+    {
+     "hash": "b0ae3adfc4a965c736f456858f87aa81b5a0710811847ef45a8d74dce7665c5d",
+     "side": "right"
+    },
+    {
+     "hash": "6372ab70e3297cbc16e3bbc5fbafad076d4e32970d556ac5bcc38b9e3f93f49e",
+     "side": "right"
+    },
+    {
+     "hash": "f5354f28e24e61835b6d839a0464f17b233fc5b47721967555798d7257c785fe",
+     "side": "right"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 144.17,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -28.56,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 103.71,
+    "realized_pct": -28.06,
+    "ticker": "AVAV"
+   },
+   "leaf": {
+    "anchor_price": "144.1700",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.1000",
+    "p5": "-42.0000",
+    "p50": "0.5000",
+    "p75": "25.0000",
+    "p95": "74.3000",
+    "prob_positive": "50.6000",
+    "ticker": "AVAV"
+   },
+   "leaf_hash": "f3d17bc2c46c9f39f8c22e1fc49df758d256d1d4ac48edb3b72e4846ef26d7fa",
+   "merkle_proof": [
+    {
+     "hash": "f46f486c7032cc685498911f711b32df9bb6492caa236ff6f75633468fcfc6f4",
+     "side": "right"
+    },
+    {
+     "hash": "98c27ac1e9a16dafbe94c0486bb2f64e5e9b7769a3dbfc06622f982cffbdd31f",
+     "side": "right"
+    },
+    {
+     "hash": "48928e0c24874c5f6d37cd9d44065e2f878586cd0b9a649205be08b1d4cd7cd9",
+     "side": "left"
+    },
+    {
+     "hash": "50acbde26495fdb4f6fb6214661f9b8fe58133117cb44e097dcfe677aae03c14",
+     "side": "left"
+    },
+    {
+     "hash": "424a5592bbb915b42c58d0d2e917242889d47f3fdf976b29d8000d058a60f372",
+     "side": "left"
+    },
+    {
+     "hash": "1a01d00ecaaeed2509d8949aed088733736fb6bf169fcd5e1fb4e98cd23d7925",
+     "side": "left"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 369.0186,
+    "anchor_drift_pct": -0.18,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -10.57,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 340.36,
+    "realized_pct": -7.77,
+    "ticker": "AVGO"
+   },
+   "leaf": {
+    "anchor_price": "369.6800",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-10.0000",
+    "p5": "-26.7000",
+    "p50": "2.8000",
+    "p75": "17.4000",
+    "p95": "52.1000",
+    "prob_positive": "55.6000",
+    "ticker": "AVGO"
+   },
+   "leaf_hash": "df81dc3eaef02c44b142171fa1d2461c2ea3607d0a2913f03a5b429bf3c9c625",
+   "merkle_proof": [
+    {
+     "hash": "e00f9548a5334504343a130ded6bffd885f40689adf1db9152047ff0390ea8c6",
+     "side": "right"
+    },
+    {
+     "hash": "e786a9b6bb06743d78515fdf166ffad964fc64707fe8bb236570c7a7a1a4474c",
+     "side": "left"
+    },
+    {
+     "hash": "c6af520c723c75a7370b295ca35461e6f430aa9b13f964447b6c4d92fa76419c",
+     "side": "left"
+    },
+    {
+     "hash": "25386c92c549114d8110e807c07f4a3fd63e3bc02f7fc0be8be99bace8ad875c",
+     "side": "left"
+    },
+    {
+     "hash": "93025113b4f77c340394ec2c8c73ef477064f5422d67bf2c1fcc6903805f2dc1",
+     "side": "right"
+    },
+    {
+     "hash": "e1dc7918aada4bf2a2e44fe67c16640457798103e114637de62dde360c8ae8bb",
+     "side": "right"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 2.95,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -26.37,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 2.06,
+    "realized_pct": -30.17,
+    "ticker": "BBAI"
+   },
+   "leaf": {
+    "anchor_price": "2.9500",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-22.7000",
+    "p5": "-44.4000",
+    "p50": "-3.8000",
+    "p75": "19.8000",
+    "p95": "66.5000",
+    "prob_positive": "45.3000",
+    "ticker": "BBAI"
+   },
+   "leaf_hash": "3204fc1542c80fa7e48939bf13d62a4316302e9bdd22706b4e698e0e84a25338",
+   "merkle_proof": [
+    {
+     "hash": "32ad2b8856688ef89420aad84202ff9312ee592c28daf771b203f69ed2acf432",
+     "side": "right"
+    },
+    {
+     "hash": "bb39e7d57f189a2f3dfba4361588a7c2fa9dca7ca4dacd0fd1458e506da63992",
+     "side": "right"
+    },
+    {
+     "hash": "d54622e6be6d2754c71ffc8704ec78aedce943618baa4b73c6eff672e405ce47",
+     "side": "left"
+    },
+    {
+     "hash": "505db67f1fefbad4d4de77bc51765dfb0bca86c20af84441867ac4dcb0cc3c1b",
+     "side": "right"
+    },
+    {
+     "hash": "eb6d4dad99ccb1737d7b2951ed4b73e773879f55b0176a43d465c64118094793",
+     "side": "right"
+    },
+    {
+     "hash": "a8f4959993d2b68cff6045276dcba1b9a5f2572ed08bd6ffac255854c9034734",
+     "side": "right"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 313.04,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -1.7,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 307.1,
+    "realized_pct": -1.9,
+    "ticker": "CDNS"
+   },
+   "leaf": {
+    "anchor_price": "313.0400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-11.9000",
+    "p5": "-28.0000",
+    "p50": "-0.2000",
+    "p75": "13.1000",
+    "p95": "38.3000",
+    "prob_positive": "49.5000",
+    "ticker": "CDNS"
+   },
+   "leaf_hash": "51b17b17d5e75b9aced5f6b0bb63849d99fd262e60f85b9232830087c0bb3f6a",
+   "merkle_proof": [
+    {
+     "hash": "5199a2de23bb4a82b7a3ff76e5216c85e2548a953598b38343b5eec0d8fa1f84",
+     "side": "left"
+    },
+    {
+     "hash": "65456058d2cabacb62304ce88e8bfde2fdabbf057c6c09a94c28c5de723c1d5e",
+     "side": "right"
+    },
+    {
+     "hash": "ccbe25d0f326f759b9d8936112db3e003fa0ec4962cca0bbd61d8d748e234d68",
+     "side": "right"
+    },
+    {
+     "hash": "6d9bd5f66d6e114f7efc1866a7c27ae1fba44bf5341f6e17c0bc3ba59d6df984",
+     "side": "left"
+    },
+    {
+     "hash": "9ec60dbf9fd4f9463584f5391a4f77fc9a80e44a31d349458d0a8bfb41500c99",
+     "side": "left"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 279.8803,
+    "anchor_drift_pct": -0.15,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -6.7,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 261.14,
+    "realized_pct": -6.7,
+    "ticker": "CEG"
+   },
+   "leaf": {
+    "anchor_price": "280.3100",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-11.6000",
+    "p5": "-26.6000",
+    "p50": "0.0000",
+    "p75": "13.2000",
+    "p95": "36.3000",
+    "prob_positive": "50.0000",
+    "ticker": "CEG"
+   },
+   "leaf_hash": "d099f2d446572229731ecdb9a2483455b81f9ff0ea18bcf42dc1bc5627164bc0",
+   "merkle_proof": [
+    {
+     "hash": "d08630c27f3d2510ff2535cc3f894c3af625a6c053b073380ac6a9c590ab26aa",
+     "side": "left"
+    },
+    {
+     "hash": "c721bf613104fb0112b31a59458d2e56f74188693075382480876c78defb0521",
+     "side": "right"
+    },
+    {
+     "hash": "3192ca85849a6c56cdf102901fc41e5b7cc64a3a63bb52cdbaccbd203dbb0653",
+     "side": "left"
+    },
+    {
+     "hash": "749f03f0689ec88e52b610721c099370db3e439b7d87c7dc9641f2524e4a4fae",
+     "side": "left"
+    },
+    {
+     "hash": "10b0c3682b995cb44332a7b4c5f4ba3bced4794dde294f1dbc9dd593b880c3ef",
+     "side": "right"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 272.03,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -0.59,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 260.64,
+    "realized_pct": -4.19,
+    "ticker": "COHR"
+   },
+   "leaf": {
+    "anchor_price": "272.0300",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-26.8000",
+    "p5": "-51.5000",
+    "p50": "-3.6000",
+    "p75": "27.0000",
+    "p95": "91.5000",
+    "prob_positive": "46.4000",
+    "ticker": "COHR"
+   },
+   "leaf_hash": "13529b35e1a4da08002ef043897381b764c9637562533f05cad7e856cd573765",
+   "merkle_proof": [
+    {
+     "hash": "1382497c5a8d32f1ae0233d6f5ffe45939846b93b992e3450cfb134c505f3441",
+     "side": "right"
+    },
+    {
+     "hash": "812111588d898eb6e5672118596cfa11606afa2b74c467ff22f8ef9c4cdb0ce7",
+     "side": "right"
+    },
+    {
+     "hash": "f49ec42f40156b3f05ce9a917bb0ef6a1717f1f0b0af49ea65bd8ce097a43e97",
+     "side": "right"
+    },
+    {
+     "hash": "06b5bb23a8faccfe1782a65cb7d1e0cc3544914dc28586d7b48aecc33b3ef73d",
+     "side": "left"
+    },
+    {
+     "hash": "c9b63fc17350fe21de77ed258c8d9cffa6421b21c8d61b86fc825bec2b8a77c8",
+     "side": "left"
+    },
+    {
+     "hash": "394e6e610801374f9b10621c58c97e7181a7ab43e68b19a7893fe42efdf7c0b8",
+     "side": "right"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 206.63,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -37.8,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 113.02,
+    "realized_pct": -45.3,
+    "ticker": "CRDO"
+   },
+   "leaf": {
+    "anchor_price": "206.6300",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-30.7000",
+    "p5": "-55.1000",
+    "p50": "-7.5000",
+    "p75": "23.6000",
+    "p95": "90.5000",
+    "prob_positive": "42.6000",
+    "ticker": "CRDO"
+   },
+   "leaf_hash": "4c113b9b8deb7f1c02a4190bf1376699db22cf7bb49f70540545dba739c8b837",
+   "merkle_proof": [
+    {
+     "hash": "4c03358d72045ef8b18b6defa18730335e7f58930410ddfb5a2da8dfda847235",
+     "side": "left"
+    },
+    {
+     "hash": "15a871cb7495a75a5336f13d2533f4dec3d12a6861f661441fd4d1a3ba8310f6",
+     "side": "right"
+    },
+    {
+     "hash": "964852c3cb4a12bf48bbc7ff9f57825bd7410ce433c89d321de2ac247e3860d5",
+     "side": "left"
+    },
+    {
+     "hash": "e0226f9d0b150c7ed3859856bde44431997204fd29c889c993f89b459c8973e9",
+     "side": "left"
+    },
+    {
+     "hash": "5af8cfde95ff0212e71cea8b821ab9ffd22d4bc56e72d9f807066ecefaa5fe69",
+     "side": "right"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 257.6432,
+    "anchor_drift_pct": -0.18,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -15.23,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 192.37,
+    "realized_pct": -25.33,
+    "ticker": "CRM"
+   },
+   "leaf": {
+    "anchor_price": "258.1100",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-35.3000",
+    "p5": "-61.2000",
+    "p50": "-10.1000",
+    "p75": "24.9000",
+    "p95": "108.1000",
+    "prob_positive": "41.4000",
+    "ticker": "CRM"
+   },
+   "leaf_hash": "1b0925d3c696ff25e067a067026e178fe21281febc2dd4889d989b0b50cc0e06",
+   "merkle_proof": [
+    {
+     "hash": "1a4e3a910aab12a00e2821f35179e8feaa6f5b4fc8f7cc72e47e2f698c140457",
+     "side": "left"
+    },
+    {
+     "hash": "7261dd2fd4e944a6679eabe1affb51b68f0842bc518b638c23301da15719fdfd",
+     "side": "left"
+    },
+    {
+     "hash": "dd0f122ef14e7310fe2e6393996520dde799abf659879f825e8f99cf31316b15",
+     "side": "right"
+    },
+    {
+     "hash": "98e69643c6855a8e2591a4a5a7e0e6fa15f82640048bf8660f79fb73bce0034e",
+     "side": "right"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 215.07,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 20.14,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 239.25,
+    "realized_pct": 11.24,
+    "ticker": "CRWD"
+   },
+   "leaf": {
+    "anchor_price": "215.0700",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-34.3000",
+    "p5": "-60.7000",
+    "p50": "-8.9000",
+    "p75": "26.1000",
+    "p95": "110.7000",
+    "prob_positive": "42.2000",
+    "ticker": "CRWD"
+   },
+   "leaf_hash": "69c78faa06636e5382771ae7ac3e8f027855b368f3d9536c893902ac9c8c790c",
+   "merkle_proof": [
+    {
+     "hash": "69cc2ed096cc2bee5cafed07c90f87df3bc27e361ad4188c051c2f642f58236a",
+     "side": "right"
+    },
+    {
+     "hash": "2aec1116508f0b56aad937f138d771d767fbfc6ccdd5e8e1a21f0cbdb4fb8277",
+     "side": "left"
+    },
+    {
+     "hash": "d2545c13ee43257e833afff9366f76af7490ed009b163ffee213c9dee0a54996",
+     "side": "left"
+    },
+    {
+     "hash": "4b98a65de9a4285aabb204110fd64f014d2587dabc6f3f8225feddcaafcdfb0d",
+     "side": "left"
+    },
+    {
+     "hash": "b06bc169491b93d0f652ed6a58e3685371cef9dcc769d50418437a0242963a00",
+     "side": "left"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 223.84,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -13.91,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 188.0,
+    "realized_pct": -16.01,
+    "ticker": "DDOG"
+   },
+   "leaf": {
+    "anchor_price": "223.8400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-20.5000",
+    "p5": "-43.5000",
+    "p50": "-2.1000",
+    "p75": "20.7000",
+    "p95": "69.7000",
+    "prob_positive": "47.3000",
+    "ticker": "DDOG"
+   },
+   "leaf_hash": "6326754dbd2492afa0ffbfd6d4a61044dbd4971529703ae5bc7317561aaca2c0",
+   "merkle_proof": [
+    {
+     "hash": "63a54ceae9110592197f789d7f3613f9e58beea1c6da08598d24c50275fd302a",
+     "side": "right"
+    },
+    {
+     "hash": "a9a446b60e71e773c57dc2adbb5691637514b85fe8cc38632377ba2a173008eb",
+     "side": "right"
+    },
+    {
+     "hash": "904ba8f81fdfb1e4a3328d1dff2c356f004cf0798683850a30c8501e289807d0",
+     "side": "left"
+    },
+    {
+     "hash": "6dbddb7d7c814a8550620d77d5401e05ad2a7bda234a11e10d74632ca0686a5f",
+     "side": "right"
+    },
+    {
+     "hash": "b06bc169491b93d0f652ed6a58e3685371cef9dcc769d50418437a0242963a00",
+     "side": "left"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 424.4207,
+    "anchor_drift_pct": -0.14,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -11.95,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 357.15,
+    "realized_pct": -15.85,
+    "ticker": "DELL"
+   },
+   "leaf": {
+    "anchor_price": "425.0000",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-22.1000",
+    "p5": "-44.4000",
+    "p50": "-3.9000",
+    "p75": "18.6000",
+    "p95": "66.0000",
+    "prob_positive": "44.9000",
+    "ticker": "DELL"
+   },
+   "leaf_hash": "676ad790376a90e9b21e254964cb397141848d0f4d5f9399f328f53eb662c2cd",
+   "merkle_proof": [
+    {
+     "hash": "6581a83f4bc75929c7cd817d493c7d9db04cd07ce07b77db255810805c0221ab",
+     "side": "left"
+    },
+    {
+     "hash": "6ec0c295ff3ab5cb90afbdd60a15fb826486532d9081d7ee30a4936a24b329d3",
+     "side": "right"
+    },
+    {
+     "hash": "e6ab154ab6092956dc789d6aac5c985138ade8782d2ccbaba44524f182125a18",
+     "side": "right"
+    },
+    {
+     "hash": "4b98a65de9a4285aabb204110fd64f014d2587dabc6f3f8225feddcaafcdfb0d",
+     "side": "left"
+    },
+    {
+     "hash": "b06bc169491b93d0f652ed6a58e3685371cef9dcc769d50418437a0242963a00",
+     "side": "left"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 389.5004,
+    "anchor_drift_pct": -0.31,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -10.2,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 352.11,
+    "realized_pct": -9.6,
+    "ticker": "ETN"
+   },
+   "leaf": {
+    "anchor_price": "390.7100",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-11.4000",
+    "p5": "-26.6000",
+    "p50": "0.6000",
+    "p75": "14.2000",
+    "p95": "37.9000",
+    "prob_positive": "51.3000",
+    "ticker": "ETN"
+   },
+   "leaf_hash": "cdfe7227536710100aa0957a28eb16914376b3bfe48feb270c029154c5140430",
+   "merkle_proof": [
+    {
+     "hash": "cf2cc7c132b4cd9c84593c2c8bdbdbb7d10895188cafe596efa4173e65d56441",
+     "side": "right"
+    },
+    {
+     "hash": "61a17c479c2164d6691396bd73f80ac0a591f7ec4ed5ca575ba44349c6933e1d",
+     "side": "right"
+    },
+    {
+     "hash": "2a3cf5f392737f8d569baff9b40cb42df00bc5d554ac6d828f8bf2ecd5c71c15",
+     "side": "right"
+    },
+    {
+     "hash": "749f03f0689ec88e52b610721c099370db3e439b7d87c7dc9641f2524e4a4fae",
+     "side": "left"
+    },
+    {
+     "hash": "10b0c3682b995cb44332a7b4c5f4ba3bced4794dde294f1dbc9dd593b880c3ef",
+     "side": "right"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 161.85,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -7.16,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 147.84,
+    "realized_pct": -8.66,
+    "ticker": "FTNT"
+   },
+   "leaf": {
+    "anchor_price": "161.8500",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-17.5000",
+    "p5": "-37.4000",
+    "p50": "-1.5000",
+    "p75": "17.5000",
+    "p95": "55.0000",
+    "prob_positive": "47.5000",
+    "ticker": "FTNT"
+   },
+   "leaf_hash": "f881066b63c3c0c992dea61d738ea573585179b919d68d3cb9b4269991e4c43c",
+   "merkle_proof": [
+    {
+     "hash": "f7eb6b4385a71c08ed57a8d65091291c3fbcedb35ecae1cfdd4f37f7e0648423",
+     "side": "left"
+    },
+    {
+     "hash": "248f41d565c68597abdf963589b01d74cbeeeaa411905042cb7eecf4a1443fc2",
+     "side": "right"
+    },
+    {
+     "hash": "a2eb745817811a084b26d611d5e075ef4d8c9060a11dbb61178289c6470076d4",
+     "side": "left"
+    },
+    {
+     "hash": "0934098a91aaf3f896ab17ba715e12d4ecdbba722c77e15de46c0b19df9d3494",
+     "side": "right"
+    },
+    {
+     "hash": "e2014af064c982c5615c868e33f7b8cd01af722f84fe810d28f44eb31295e617",
+     "side": "left"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 145.2036,
+    "anchor_drift_pct": -0.24,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -18.5,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 115.73,
+    "realized_pct": -20.3,
+    "ticker": "GLW"
+   },
+   "leaf": {
+    "anchor_price": "145.5600",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.0000",
+    "p5": "-40.4000",
+    "p50": "-1.8000",
+    "p75": "19.2000",
+    "p95": "61.9000",
+    "prob_positive": "47.6000",
+    "ticker": "GLW"
+   },
+   "leaf_hash": "7072c19c35939251b90517e25bedfa2dccaa4fe8277d3dbd4edfcd9d75a7c788",
+   "merkle_proof": [
+    {
+     "hash": "70b16d5a42824da208ca136f48613c7a7760b2c8b73b67d272ad8fd4fe04698b",
+     "side": "right"
+    },
+    {
+     "hash": "dc4d36d43eada0349fe0c26c8e2d76cb9ca4ae6e0eccb0681c3a58d6a7757bc2",
+     "side": "right"
+    },
+    {
+     "hash": "0fa6fab79896e5d012bd55a46b6543bd76cdff97ddb7567189cc9b809f5b3e7e",
+     "side": "right"
+    },
+    {
+     "hash": "4ecfaae1540243b48f15d14b5ae55172a180358e3130c5ab56caa9b348f13e61",
+     "side": "left"
+    },
+    {
+     "hash": "ebddd3c84c5aa405bd662a5816ee159108a57d122130f0ceaf4897627f4fd767",
+     "side": "right"
+    },
+    {
+     "hash": "84c44ef78a6dacc73c2e7f7cbf51e11bbff4c6d0cc5e97105b161bc528faf02c",
+     "side": "left"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 334.5466,
+    "anchor_drift_pct": -0.14,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -15.49,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 291.4072,
+    "realized_pct": -12.89,
+    "ticker": "GOOGL"
+   },
+   "leaf": {
+    "anchor_price": "335.0200",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-5.9000",
+    "p5": "-18.1000",
+    "p50": "2.6000",
+    "p75": "11.9000",
+    "p95": "28.5000",
+    "prob_positive": "57.9000",
+    "ticker": "GOOGL"
+   },
+   "leaf_hash": "9e9d21f97f81198f31b1bc9685c5f2f2ffe4b4a36804f8bc7b76873b86a96853",
+   "merkle_proof": [
+    {
+     "hash": "9e88bba415837165a9d6ac0321d158ba9f44c63bd20994134d0313281afc30e7",
+     "side": "left"
+    },
+    {
+     "hash": "fb148a462a70577339d5020e49de64f2a15b88c90b008148270d5365f8528614",
+     "side": "right"
+    },
+    {
+     "hash": "b7ae28c6681d925610e0309f5b0eaf58995b9f2f62c2c16f74fda383104bd9fd",
+     "side": "right"
+    },
+    {
+     "hash": "9278e0c433da549a6613d1d2686e5485f07239b910bd76d5b629a75c9179d0e1",
+     "side": "left"
+    },
+    {
+     "hash": "f5354f28e24e61835b6d839a0464f17b233fc5b47721967555798d7257c785fe",
+     "side": "right"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 229.8117,
+    "anchor_drift_pct": -0.69,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 10.14,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 252.66,
+    "realized_pct": 9.94,
+    "ticker": "IBM"
+   },
+   "leaf": {
+    "anchor_price": "231.4000",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-11.8000",
+    "p5": "-27.7000",
+    "p50": "-0.2000",
+    "p75": "12.8000",
+    "p95": "37.7000",
+    "prob_positive": "49.4000",
+    "ticker": "IBM"
+   },
+   "leaf_hash": "857e5bd2291a46e4c8bfe4286951ef9b58e098e59aa548ec7f4a8606afd3b5a2",
+   "merkle_proof": [
+    {
+     "hash": "86e63554b9e0b80ea4d8d58e8bdbad0131acd4d2ffaee3579aa6ab1ebb38f708",
+     "side": "right"
+    },
+    {
+     "hash": "7ca8d8ed929834f72c2a7696d46c24ddf530bfb6c57a365577cce7017fa298f7",
+     "side": "left"
+    },
+    {
+     "hash": "b76aff6f90e173ceab9e37327045a781ec43d0d43a256a1afd0dfad608d1467d",
+     "side": "left"
+    },
+    {
+     "hash": "a3fa7dcf54f7be56b3ede9413387716b1003418b0bb9bf45b7df4f1eaaa3fc15",
+     "side": "right"
+    },
+    {
+     "hash": "eadcca1e1196a05452e4c6757e670b0450007b2d35cefe4a8daaabca4e3ef446",
+     "side": "right"
+    },
+    {
+     "hash": "f364a90b383c4de7637759d3d722db26993a2d790c246e60d9e7ae07810345f1",
+     "side": "right"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 88.97,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -27.1,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 60.5,
+    "realized_pct": -32.0,
+    "ticker": "INTC"
+   },
+   "leaf": {
+    "anchor_price": "88.9700",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-21.6000",
+    "p5": "-42.0000",
+    "p50": "-4.9000",
+    "p75": "15.3000",
+    "p95": "55.8000",
+    "prob_positive": "43.0000",
+    "ticker": "INTC"
+   },
+   "leaf_hash": "a8edada9c887554b0ba32caf75e2aaabcd03d8be1bfcc6bd04c22b8cab4400a1",
+   "merkle_proof": [
+    {
+     "hash": "a8aadf3c57619aa4ab6659973ff4dee4b70bb439e67b243d98ffb4f5cc496ccc",
+     "side": "left"
+    },
+    {
+     "hash": "9d49bbfa2ebcbe1156b4a62c7dc317e0726a1e0dd74869e57dcea4867a385419",
+     "side": "right"
+    },
+    {
+     "hash": "613a79222fe156460446240935c1d504208d82c9c1707f62b1ec051e6031d740",
+     "side": "left"
+    },
+    {
+     "hash": "056d389d3ecb44c44c9849fac1c5d08f63a685772b1dcad5584a8b141b5d1999",
+     "side": "left"
+    },
+    {
+     "hash": "50420c043d74e8e07035f8efc67bf425c2ba0697119f8d6bada32ccc0a71a76c",
+     "side": "left"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 37.78,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -17.7,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 28.79,
+    "realized_pct": -23.8,
+    "ticker": "IONQ"
+   },
+   "leaf": {
+    "anchor_price": "37.7800",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-29.4000",
+    "p5": "-53.8000",
+    "p50": "-6.1000",
+    "p75": "25.0000",
+    "p95": "113.3000",
+    "prob_positive": "44.1000",
+    "ticker": "IONQ"
+   },
+   "leaf_hash": "6c382e090799643099cfc2b0a913e27b84be883f0b95cccf4cbcc454c4cd9ee2",
+   "merkle_proof": [
+    {
+     "hash": "6c7ac373009f38fd1b19ba93c4ffacde7762926b0111c4f1c5c4c163b6ff2929",
+     "side": "right"
+    },
+    {
+     "hash": "2692246217d4b6ed1c909f19f9f8363c9045b91fb11552331099c0a9abf457a4",
+     "side": "right"
+    },
+    {
+     "hash": "c160982a67be7740b87c60a64a50b8cd771ca4529d667879743e9f1c3273d5cd",
+     "side": "left"
+    },
+    {
+     "hash": "db9d3f14a4ed102bb4dec945525524a6aff1c65700872c9ce7f5edc0189a2743",
+     "side": "right"
+    },
+    {
+     "hash": "ebddd3c84c5aa405bd662a5816ee159108a57d122130f0ceaf4897627f4fd767",
+     "side": "right"
+    },
+    {
+     "hash": "84c44ef78a6dacc73c2e7f7cbf51e11bbff4c6d0cc5e97105b161bc528faf02c",
+     "side": "left"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 46.4172,
+    "anchor_drift_pct": -0.65,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -0.65,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 45.698,
+    "realized_pct": -1.55,
+    "ticker": "IRDM"
+   },
+   "leaf": {
+    "anchor_price": "46.7200",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-14.1000",
+    "p5": "-31.8000",
+    "p50": "-0.9000",
+    "p75": "14.2000",
+    "p95": "43.9000",
+    "prob_positive": "48.3000",
+    "ticker": "IRDM"
+   },
+   "leaf_hash": "3d185022d03051478c3f4c809603df18014f1601d358fdc6c770a8688350e5eb",
+   "merkle_proof": [
+    {
+     "hash": "3cd60f690accb50e79caa25c366488d73bda5d77663ebf5a3841f0bb187498e6",
+     "side": "left"
+    },
+    {
+     "hash": "1a23b7a602950c07b2bd5a6d9c27393d7163db01bcad57f3c369eac262ba6acf",
+     "side": "right"
+    },
+    {
+     "hash": "e07792f1045d1a5623550cd810bccbcdc8bfeb2a0fb56f57557ee6b6790b9e75",
+     "side": "left"
+    },
+    {
+     "hash": "b645c2ecdb30c0ae48af5ad1fec589009e89aa4e1e272041c8336f5b5e793dc2",
+     "side": "right"
+    },
+    {
+     "hash": "b55c45ed84d17c20401feff65a94bc5d7a4478b84c1464f04fc23006c79ad9db",
+     "side": "left"
+    },
+    {
+     "hash": "a8f4959993d2b68cff6045276dcba1b9a5f2572ed08bd6ffac255854c9034734",
+     "side": "right"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 74.9593,
+    "anchor_drift_pct": -66.75,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -4.04,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 72.6072,
+    "realized_pct": -3.14,
+    "ticker": "ITA"
+   },
+   "leaf": {
+    "anchor_price": "225.4600",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-7.7000",
+    "p5": "-19.0000",
+    "p50": "0.9000",
+    "p75": "10.3000",
+    "p95": "25.7000",
+    "prob_positive": "52.7000",
+    "ticker": "ITA"
+   },
+   "leaf_hash": "4ada005d986aaa827dedfa75253edbb98207c054b9d5cfd99917c259d008eda5",
+   "merkle_proof": [
+    {
+     "hash": "4a0dbe040390b4887fa9d9b3be35a91e60ede0abe9c400c3e4609bb324f2e34a",
+     "side": "left"
+    },
+    {
+     "hash": "6e06150bb06f7933c6c6d4221708bc999066f41e6063d0e941391e93c6e29dc6",
+     "side": "left"
+    },
+    {
+     "hash": "a107808c69859ea97345527638e4c216a7e4536b19db43fc77bf9c3226f2d0db",
+     "side": "left"
+    },
+    {
+     "hash": "09f294d397236955f8041af7d3579fda97a4a9fbf5fef4ba220d6255f8064573",
+     "side": "right"
+    },
+    {
+     "hash": "5af8cfde95ff0212e71cea8b821ab9ffd22d4bc56e72d9f807066ecefaa5fe69",
+     "side": "right"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 170.6174,
+    "anchor_drift_pct": -0.16,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -12.77,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 146.96,
+    "realized_pct": -13.87,
+    "ticker": "KLAC"
+   },
+   "leaf": {
+    "anchor_price": "170.8900",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-15.1000",
+    "p5": "-33.0000",
+    "p50": "-1.1000",
+    "p75": "15.2000",
+    "p95": "46.1000",
+    "prob_positive": "48.1000",
+    "ticker": "KLAC"
+   },
+   "leaf_hash": "4a0dbe040390b4887fa9d9b3be35a91e60ede0abe9c400c3e4609bb324f2e34a",
+   "merkle_proof": [
+    {
+     "hash": "4ada005d986aaa827dedfa75253edbb98207c054b9d5cfd99917c259d008eda5",
+     "side": "right"
+    },
+    {
+     "hash": "6e06150bb06f7933c6c6d4221708bc999066f41e6063d0e941391e93c6e29dc6",
+     "side": "left"
+    },
+    {
+     "hash": "a107808c69859ea97345527638e4c216a7e4536b19db43fc77bf9c3226f2d0db",
+     "side": "left"
+    },
+    {
+     "hash": "09f294d397236955f8041af7d3579fda97a4a9fbf5fef4ba220d6255f8064573",
+     "side": "right"
+    },
+    {
+     "hash": "5af8cfde95ff0212e71cea8b821ab9ffd22d4bc56e72d9f807066ecefaa5fe69",
+     "side": "right"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 49.34,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -36.6,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 31.33,
+    "realized_pct": -36.5,
+    "ticker": "KTOS"
+   },
+   "leaf": {
+    "anchor_price": "49.3400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-18.5000",
+    "p5": "-39.5000",
+    "p50": "0.1000",
+    "p75": "22.9000",
+    "p95": "65.7000",
+    "prob_positive": "50.1000",
+    "ticker": "KTOS"
+   },
+   "leaf_hash": "17dda8b71803cec02b06a84444e898b83661cedcfc77bb753589a4ae3735a25f",
+   "merkle_proof": [
+    {
+     "hash": "167dcbccf2a558d38e274b88473e1a40092daacea82db326594861bbdc1f0129",
+     "side": "left"
+    },
+    {
+     "hash": "34aeaff7e235898c43333f88421c74c0687a5bbd828e65b66587d7d7f21f8001",
+     "side": "left"
+    },
+    {
+     "hash": "f49ec42f40156b3f05ce9a917bb0ef6a1717f1f0b0af49ea65bd8ce097a43e97",
+     "side": "right"
+    },
+    {
+     "hash": "06b5bb23a8faccfe1782a65cb7d1e0cc3544914dc28586d7b48aecc33b3ef73d",
+     "side": "left"
+    },
+    {
+     "hash": "c9b63fc17350fe21de77ed258c8d9cffa6421b21c8d61b86fc825bec2b8a77c8",
+     "side": "left"
+    },
+    {
+     "hash": "394e6e610801374f9b10621c58c97e7181a7ab43e68b19a7893fe42efdf7c0b8",
+     "side": "right"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 868.95,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -27.11,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 587.32,
+    "realized_pct": -32.41,
+    "ticker": "LITE"
+   },
+   "leaf": {
+    "anchor_price": "868.9500",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-27.2000",
+    "p5": "-50.9000",
+    "p50": "-5.3000",
+    "p75": "23.1000",
+    "p95": "82.7000",
+    "prob_positive": "44.3000",
+    "ticker": "LITE"
+   },
+   "leaf_hash": "57be80305045563a96188a83b6a2e549557456d7ff6d2cf216606ce2f9973ada",
+   "merkle_proof": [
+    {
+     "hash": "58f283757185d7c9da288291d8d6d66ed6a4fafc1a62d6d1e3ffa6a54fdc47db",
+     "side": "right"
+    },
+    {
+     "hash": "12b790bb495ae613b0ffc515b4a3570b1d1022d302d43c9f1bf3b3afd0b0c8b1",
+     "side": "right"
+    },
+    {
+     "hash": "3327b8f3c32ef52d25a465e405260388eefa928af77b3a6655321ec415fb92ed",
+     "side": "right"
+    },
+    {
+     "hash": "4104a1a9b00536e90e9359a2948db3f25809aa63b7d3fd5ca0e15f4ee0dfde22",
+     "side": "right"
+    },
+    {
+     "hash": "2d537ef7eec972ad4242b3e18c37c24806ebbf7bd15d3530781b1d38b06d3f3b",
+     "side": "right"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 289.3819,
+    "anchor_drift_pct": -0.28,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -28.69,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 199.11,
+    "realized_pct": -31.19,
+    "ticker": "LRCX"
+   },
+   "leaf": {
+    "anchor_price": "290.2000",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.3000",
+    "p5": "-39.4000",
+    "p50": "-2.5000",
+    "p75": "17.9000",
+    "p95": "56.9000",
+    "prob_positive": "46.3000",
+    "ticker": "LRCX"
+   },
+   "leaf_hash": "318bdaf3ae71349996b359329ded5b97ec265ba822885939ba018d441aaa2bda",
+   "merkle_proof": [
+    {
+     "hash": "31105589dc5885c5df0371d9d0ccb8f82e2137cb8cf78eb93ecc9f96dfb6d9ec",
+     "side": "left"
+    },
+    {
+     "hash": "eae6b9b860cc28d9ed9705c95264d1dbf5721a1cc925231487554a292640c7f9",
+     "side": "left"
+    },
+    {
+     "hash": "338928d49764162ad8b763f40df855aff4e2b2edb4870977306562d3cc31c17b",
+     "side": "right"
+    },
+    {
+     "hash": "505db67f1fefbad4d4de77bc51765dfb0bca86c20af84441867ac4dcb0cc3c1b",
+     "side": "right"
+    },
+    {
+     "hash": "eb6d4dad99ccb1737d7b2951ed4b73e773879f55b0176a43d465c64118094793",
+     "side": "right"
+    },
+    {
+     "hash": "a8f4959993d2b68cff6045276dcba1b9a5f2572ed08bd6ffac255854c9034734",
+     "side": "right"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 14.72,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -16.34,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 11.27,
+    "realized_pct": -23.44,
+    "ticker": "LUNR"
+   },
+   "leaf": {
+    "anchor_price": "14.7200",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-30.0000",
+    "p5": "-53.7000",
+    "p50": "-7.1000",
+    "p75": "23.2000",
+    "p95": "86.1000",
+    "prob_positive": "43.2000",
+    "ticker": "LUNR"
+   },
+   "leaf_hash": "84dacc6ac0f99f53458aaef3fb33ace45f46cb4d59efe74d435f573a008f15d1",
+   "merkle_proof": [
+    {
+     "hash": "848bfd7897dc5704f1a0a7b03ccac1698ca6ee406255127bef6014576e3a715c",
+     "side": "left"
+    },
+    {
+     "hash": "b791057ea4056d174f26bdde23085d886bdec7c15f1dea2fa825d7b66c4f3d4e",
+     "side": "right"
+    },
+    {
+     "hash": "b76aff6f90e173ceab9e37327045a781ec43d0d43a256a1afd0dfad608d1467d",
+     "side": "left"
+    },
+    {
+     "hash": "a3fa7dcf54f7be56b3ede9413387716b1003418b0bb9bf45b7df4f1eaaa3fc15",
+     "side": "right"
+    },
+    {
+     "hash": "eadcca1e1196a05452e4c6757e670b0450007b2d35cefe4a8daaabca4e3ef446",
+     "side": "right"
+    },
+    {
+     "hash": "f364a90b383c4de7637759d3d722db26993a2d790c246e60d9e7ae07810345f1",
+     "side": "right"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 577.6704,
+    "anchor_drift_pct": -0.15,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 7.79,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 645.7856,
+    "realized_pct": 11.79,
+    "ticker": "META"
+   },
+   "leaf": {
+    "anchor_price": "578.5400",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-5.7000",
+    "p5": "-19.6000",
+    "p50": "4.0000",
+    "p75": "14.7000",
+    "p95": "39.8000",
+    "prob_positive": "60.6000",
+    "ticker": "META"
+   },
+   "leaf_hash": "a52b1a93e2d832e9f72f9a4b76876a1014514105e53d96a8035db1d39a4f86be",
+   "merkle_proof": [
+    {
+     "hash": "a4e2d2ba35381b73b2658c4e0003fff93bf84017fbe6936f8fe0f1a51330502b",
+     "side": "left"
+    },
+    {
+     "hash": "0ee9e3e31662a3fb619a61c8653e473f4d400fe1ac025bd749d24a2bca9cd00d",
+     "side": "left"
+    },
+    {
+     "hash": "4a82c0f75d08254c83e2424cf1bd366eecc71484ff95b198059cdc8f3dc2a9d7",
+     "side": "left"
+    },
+    {
+     "hash": "e6004c904ed86f6db68873aabfedaadf014efd526d1aed58f32510da42356ac9",
+     "side": "right"
+    },
+    {
+     "hash": "50420c043d74e8e07035f8efc67bf425c2ba0697119f8d6bada32ccc0a71a76c",
+     "side": "left"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 15.86,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -13.29,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 12.15,
+    "realized_pct": -23.39,
+    "ticker": "MRAM"
+   },
+   "leaf": {
+    "anchor_price": "15.8600",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-34.0000",
+    "p5": "-60.0000",
+    "p50": "-10.1000",
+    "p75": "22.5000",
+    "p95": "102.0000",
+    "prob_positive": "40.8000",
+    "ticker": "MRAM"
+   },
+   "leaf_hash": "da4d9a1bebc850506efdc4f8a571f369598af0a0f40c4ebc4d0466da0bb2ef51",
+   "merkle_proof": [
+    {
+     "hash": "da29813353b843bae80cb1cd44ea43e0ce6a16a634505de866d6a7f27d86782b",
+     "side": "left"
+    },
+    {
+     "hash": "a0b87aa83965629bf1b98fb52ca945d00ac14306c9fad6001bbdd503e523cafa",
+     "side": "left"
+    },
+    {
+     "hash": "94f2817b58854e1a18c2d02d190f6ed36718ef48710428409c097e0e69f0677d",
+     "side": "right"
+    },
+    {
+     "hash": "9b21a79eadfb9b47ac66fa3fbb34055cb70a664cef347ba9e8cb80f846133581",
+     "side": "right"
+    },
+    {
+     "hash": "93025113b4f77c340394ec2c8c73ef477064f5422d67bf2c1fcc6903805f2dc1",
+     "side": "right"
+    },
+    {
+     "hash": "e1dc7918aada4bf2a2e44fe67c16640457798103e114637de62dde360c8ae8bb",
+     "side": "right"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 210.3442,
+    "anchor_drift_pct": -0.02,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -24.22,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 153.92,
+    "realized_pct": -26.82,
+    "ticker": "MRVL"
+   },
+   "leaf": {
+    "anchor_price": "210.3900",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-25.9000",
+    "p5": "-51.5000",
+    "p50": "-2.6000",
+    "p75": "28.1000",
+    "p95": "118.0000",
+    "prob_positive": "47.6000",
+    "ticker": "MRVL"
+   },
+   "leaf_hash": "1bfe88447d82827508a41658bc3a6ca516a5f70d8ccc7c6256d49fcf4440b962",
+   "merkle_proof": [
+    {
+     "hash": "1bc182dff97e60429a35b745c47e592c1d3d96d676743d8bb0b65f40e55a9073",
+     "side": "left"
+    },
+    {
+     "hash": "3aabdf7c245478b4aa068ab33f2a0b68be69836f5b91e358aafcf41169d7f219",
+     "side": "right"
+    },
+    {
+     "hash": "93ed38f133365f14ce05e5392536bfc992fec7b8aa1f663f0b2c47102e1b5f12",
+     "side": "left"
+    },
+    {
+     "hash": "98e69643c6855a8e2591a4a5a7e0e6fa15f82640048bf8660f79fb73bce0034e",
+     "side": "right"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 500.0366,
+    "anchor_drift_pct": -0.2,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -7.3,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 476.54,
+    "realized_pct": -4.7,
+    "ticker": "MSFT"
+   },
+   "leaf": {
+    "anchor_price": "501.0200",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-6.1000",
+    "p5": "-18.6000",
+    "p50": "2.6000",
+    "p75": "12.2000",
+    "p95": "29.4000",
+    "prob_positive": "57.8000",
+    "ticker": "MSFT"
+   },
+   "leaf_hash": "21d44e2e60b8271509a817f735016592cc5671ee4d5ed4f70707feaa1ed9acae",
+   "merkle_proof": [
+    {
+     "hash": "2326bb12c5a8bfcf4621a5fe7950baff8d6fc706da387826ca91e788b3f51566",
+     "side": "right"
+    },
+    {
+     "hash": "99e32ff544ecfc50ebfdb4236df4aba3592f41de54cf82e88936dbbb8c1553cc",
+     "side": "right"
+    },
+    {
+     "hash": "79dcf97da523d2009abde2e63076519d2a4d0a2860885bf23f04815f01028810",
+     "side": "left"
+    },
+    {
+     "hash": "557df43c7d7a4fb99be88b547000101ed102d3936b70e9bab2ad7063231a7a48",
+     "side": "left"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 933.2869,
+    "anchor_drift_pct": -0.02,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -27.21,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 719.51,
+    "realized_pct": -22.91,
+    "ticker": "MU"
+   },
+   "leaf": {
+    "anchor_price": "933.4400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-15.3000",
+    "p5": "-38.2000",
+    "p50": "4.3000",
+    "p75": "28.5000",
+    "p95": "91.1000",
+    "prob_positive": "55.4000",
+    "ticker": "MU"
+   },
+   "leaf_hash": "d28494e913f380ef61a4359f2b2cb70aa9a77c126a9ffcb084206204df28ae70",
+   "merkle_proof": [
+    {
+     "hash": "d2865fdc9bd72f31c590a91966f048eae2b446bb50026c08013894b9a70f0f60",
+     "side": "right"
+    },
+    {
+     "hash": "b719e1393c292f5848ba96894fe99f3154cd5297a8a00aaa524793edd6a32c3b",
+     "side": "left"
+    },
+    {
+     "hash": "eeeb52505bedde76e11cc5c65b7c18040dc38602fd35585fa4e2020e006dac89",
+     "side": "right"
+    },
+    {
+     "hash": "65dedb47d2a1bf28b888bbd311a301b4a8b264c4bf9d55e749770ec061179f7e",
+     "side": "right"
+    },
+    {
+     "hash": "06f721bc05fd8cced0a58028fcb87236a48fad6e15df8f4d90aa3e1091ac4c79",
+     "side": "left"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 199.54,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -35.92,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 102.32,
+    "realized_pct": -48.72,
+    "ticker": "NBIS"
+   },
+   "leaf": {
+    "anchor_price": "199.5400",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-38.7000",
+    "p5": "-64.6000",
+    "p50": "-12.8000",
+    "p75": "24.1000",
+    "p95": "114.8000",
+    "prob_positive": "39.6000",
+    "ticker": "NBIS"
+   },
+   "leaf_hash": "c69217e4e26fdfab8a1a4e15121a244ff26d9eed61351a34bc0e6a5787ab6c83",
+   "merkle_proof": [
+    {
+     "hash": "c65d811326c6e597021d8be10c1bb87d27ebfa817ec2e4acc892b2b1661f588e",
+     "side": "left"
+    },
+    {
+     "hash": "5d055a4ef5372494c61d321b7f64602b955f24798d1f3286a36470c12a179723",
+     "side": "right"
+    },
+    {
+     "hash": "2206e54e0a41e40798c46bb94a3efa13bb515cad2c3c8471547fd04ef967cbf4",
+     "side": "right"
+    },
+    {
+     "hash": "205a129eb1fe37f094679e26346cda21caa4b74ca22e7f007b2f35f1567cf4cb",
+     "side": "right"
+    },
+    {
+     "hash": "10b0c3682b995cb44332a7b4c5f4ba3bced4794dde294f1dbc9dd593b880c3ef",
+     "side": "right"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 285.51,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 17.18,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 329.98,
+    "realized_pct": 15.58,
+    "ticker": "NET"
+   },
+   "leaf": {
+    "anchor_price": "285.5100",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.9000",
+    "p5": "-42.2000",
+    "p50": "-1.6000",
+    "p75": "20.8000",
+    "p95": "67.4000",
+    "prob_positive": "47.8000",
+    "ticker": "NET"
+   },
+   "leaf_hash": "76572ccfd6a1a8f64c81eff097ce1ec890bd9c59deb6335929abe155259347c7",
+   "merkle_proof": [
+    {
+     "hash": "75a943bc137168f6ddbb1fac33db2144c8540c7185a435897cb62b12a9bffe4f",
+     "side": "left"
+    },
+    {
+     "hash": "0f65cd474513786cbb17968eaa5ae9b67fd49720325d9066a6040593f7524ac1",
+     "side": "right"
+    },
+    {
+     "hash": "8727d899189d6671e98ba0a6473e41b730bbc0b6ad8f179277cc7ded91ef3bd1",
+     "side": "left"
+    },
+    {
+     "hash": "4ecfaae1540243b48f15d14b5ae55172a180358e3130c5ab56caa9b348f13e61",
+     "side": "left"
+    },
+    {
+     "hash": "ebddd3c84c5aa405bd662a5816ee159108a57d122130f0ceaf4897627f4fd767",
+     "side": "right"
+    },
+    {
+     "hash": "84c44ef78a6dacc73c2e7f7cbf51e11bbff4c6d0cc5e97105b161bc528faf02c",
+     "side": "left"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 142.9,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -35.29,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 90.04,
+    "realized_pct": -36.99,
+    "ticker": "NOW"
+   },
+   "leaf": {
+    "anchor_price": "142.9000",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-19.6000",
+    "p5": "-41.8000",
+    "p50": "-1.7000",
+    "p75": "20.1000",
+    "p95": "65.8000",
+    "prob_positive": "47.7000",
+    "ticker": "NOW"
+   },
+   "leaf_hash": "9cf83b80a5f5d13e209f0645307c034ba970452b7e0e181891b04a7c039efdb1",
+   "merkle_proof": [
+    {
+     "hash": "9d0e7a465e294f949d8ac1c4456abc7569aed227c174dc49286a2e3f7fdc86b6",
+     "side": "right"
+    },
+    {
+     "hash": "4f6909d8eef7f9f4be6a013e493cc3f5478eb72c26f83be064aa00148a419897",
+     "side": "left"
+    },
+    {
+     "hash": "9425735fe4c8917cbb9b702ac1d1128e6005da528ed99e32ea854aed3108d1e2",
+     "side": "left"
+    },
+    {
+     "hash": "6372ab70e3297cbc16e3bbc5fbafad076d4e32970d556ac5bcc38b9e3f93f49e",
+     "side": "right"
+    },
+    {
+     "hash": "f5354f28e24e61835b6d839a0464f17b233fc5b47721967555798d7257c785fe",
+     "side": "right"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 216.834,
+    "anchor_drift_pct": -0.28,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -33.43,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 151.72,
+    "realized_pct": -30.03,
+    "ticker": "NVDA"
+   },
+   "leaf": {
+    "anchor_price": "217.4400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-13.1000",
+    "p5": "-32.7000",
+    "p50": "3.4000",
+    "p75": "23.1000",
+    "p95": "70.0000",
+    "prob_positive": "55.0000",
+    "ticker": "NVDA"
+   },
+   "leaf_hash": "24d56e8b2db15ca39544f2bd70a5a1ffeff6e4cda6db7019c1802f472b7b16b9",
+   "merkle_proof": [
+    {
+     "hash": "241b107689193a40151f9a577371225cda35312a3a3c56746ead4701ed64803a",
+     "side": "left"
+    },
+    {
+     "hash": "b2f3ad0520ee4b970bad4855d57700140014e0b97ecdf5aa6320155cae20dc62",
+     "side": "left"
+    },
+    {
+     "hash": "79dcf97da523d2009abde2e63076519d2a4d0a2860885bf23f04815f01028810",
+     "side": "left"
+    },
+    {
+     "hash": "557df43c7d7a4fb99be88b547000101ed102d3936b70e9bab2ad7063231a7a48",
+     "side": "left"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 10.94,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -16.09,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 8.25,
+    "realized_pct": -24.59,
+    "ticker": "NVTS"
+   },
+   "leaf": {
+    "anchor_price": "10.9400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-33.5000",
+    "p5": "-58.2000",
+    "p50": "-8.5000",
+    "p75": "26.0000",
+    "p95": "100.5000",
+    "prob_positive": "42.7000",
+    "ticker": "NVTS"
+   },
+   "leaf_hash": "9fe97f9ad1c25acc26f1ddef95481e5e38d9aa09541438402d58be2f2b3dbbbd",
+   "merkle_proof": [
+    {
+     "hash": "9fd7f1cf41a401acd58b1d346f7313b084a926d766dfcb71a0288ab87cfd1023",
+     "side": "left"
+    },
+    {
+     "hash": "13047f3dc8fb11172dac7b53afdc8c3da148719b0953d36ad777552789b65375",
+     "side": "right"
+    },
+    {
+     "hash": "3d2bc8cba600145441896cb2e5c621fdcbe10a152990871f1192df9c2052a126",
+     "side": "left"
+    },
+    {
+     "hash": "9278e0c433da549a6613d1d2686e5485f07239b910bd76d5b629a75c9179d0e1",
+     "side": "left"
+    },
+    {
+     "hash": "f5354f28e24e61835b6d839a0464f17b233fc5b47721967555798d7257c785fe",
+     "side": "right"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 38.53,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -36.64,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 22.68,
+    "realized_pct": -41.14,
+    "ticker": "OKLO"
+   },
+   "leaf": {
+    "anchor_price": "38.5300",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-29.4000",
+    "p5": "-54.7000",
+    "p50": "-4.5000",
+    "p75": "29.4000",
+    "p95": "126.3000",
+    "prob_positive": "46.0000",
+    "ticker": "OKLO"
+   },
+   "leaf_hash": "241b107689193a40151f9a577371225cda35312a3a3c56746ead4701ed64803a",
+   "merkle_proof": [
+    {
+     "hash": "24d56e8b2db15ca39544f2bd70a5a1ffeff6e4cda6db7019c1802f472b7b16b9",
+     "side": "right"
+    },
+    {
+     "hash": "b2f3ad0520ee4b970bad4855d57700140014e0b97ecdf5aa6320155cae20dc62",
+     "side": "left"
+    },
+    {
+     "hash": "79dcf97da523d2009abde2e63076519d2a4d0a2860885bf23f04815f01028810",
+     "side": "left"
+    },
+    {
+     "hash": "557df43c7d7a4fb99be88b547000101ed102d3936b70e9bab2ad7063231a7a48",
+     "side": "left"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 7.04,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -28.27,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 4.36,
+    "realized_pct": -38.07,
+    "ticker": "ONDS"
+   },
+   "leaf": {
+    "anchor_price": "7.0400",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-34.5000",
+    "p5": "-59.2000",
+    "p50": "-9.8000",
+    "p75": "24.2000",
+    "p95": "99.7000",
+    "prob_positive": "41.4000",
+    "ticker": "ONDS"
+   },
+   "leaf_hash": "e7614850eace696db0d94957086b48faca7e5ed41d12427a136e546cb9431ec9",
+   "merkle_proof": [
+    {
+     "hash": "e7d2a760f964b168655de7e08fba1b0fce5083c0739b9a4ff6c0c7736e86de52",
+     "side": "right"
+    },
+    {
+     "hash": "a5eb95478ddaf18215c9d2dacbadbc16025cf0b9df85543cbbf7d1e6654aa13f",
+     "side": "left"
+    },
+    {
+     "hash": "672936d696f336041a241c50e69b4e76a2c5b2a927a6a8f63675a3a60a4ee0cf",
+     "side": "right"
+    },
+    {
+     "hash": "b285cc0ca0f4ec6ed7447aee4b535f1af058d238da486e6fd2b28b9fe03fc544",
+     "side": "left"
+    },
+    {
+     "hash": "859bbf3f0e5fe5eece4be72fd43b84a8ae622ddc624b355249c7668276d83254",
+     "side": "left"
+    },
+    {
+     "hash": "e1dc7918aada4bf2a2e44fe67c16640457798103e114637de62dde360c8ae8bb",
+     "side": "right"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 140.822,
+    "anchor_drift_pct": -0.35,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -23.48,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 107.19,
+    "realized_pct": -23.88,
+    "ticker": "ORCL"
+   },
+   "leaf": {
+    "anchor_price": "141.3200",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-14.8000",
+    "p5": "-33.5000",
+    "p50": "-0.4000",
+    "p75": "16.4000",
+    "p95": "49.2000",
+    "prob_positive": "49.3000",
+    "ticker": "ORCL"
+   },
+   "leaf_hash": "ed307db15d77e7f1cc593860848a129a0bf5d76f86758215b603539a397a0dea",
+   "merkle_proof": [
+    {
+     "hash": "ed8f0c9fdabe92079b76ff6abb624e8a73af5a6d761de19c5a4cd3060143bdc1",
+     "side": "right"
+    },
+    {
+     "hash": "be92d84059b072365fb22613e968f33f88a8524c50395ed60c8fff019f617a6c",
+     "side": "right"
+    },
+    {
+     "hash": "84b694c7f92ea1736fad4e11df08da5ad37875a12a5c6ccc50009358de567978",
+     "side": "left"
+    },
+    {
+     "hash": "9775e744f7a171951288d49faa9260652d54bb7147c3b4593df5ad53ffb14fa8",
+     "side": "left"
+    },
+    {
+     "hash": "9df5e8f5328ae607e27af97447330936ee3b0053ef2c3bc8c8ae61e31df80836",
+     "side": "right"
+    },
+    {
+     "hash": "1a01d00ecaaeed2509d8949aed088733736fb6bf169fcd5e1fb4e98cd23d7925",
+     "side": "left"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 362.09,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 14.93,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 404.58,
+    "realized_pct": 11.73,
+    "ticker": "PANW"
+   },
+   "leaf": {
+    "anchor_price": "362.0900",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-22.8000",
+    "p5": "-45.1000",
+    "p50": "-3.2000",
+    "p75": "21.4000",
+    "p95": "70.8000",
+    "prob_positive": "46.1000",
+    "ticker": "PANW"
+   },
+   "leaf_hash": "cc0ddd6fd1e22792cdf1061357cebf00663dcb6822dc785c90ed82dad10c0c54",
+   "merkle_proof": [
+    {
+     "hash": "cb9fdcba7d910e3d8a96156635545cd02b35e886f6771609ac799d09d13521a3",
+     "side": "left"
+    },
+    {
+     "hash": "cdb4d9721869711c0426305dc3fc6e18736af1bdde2f595b78722c094d3daa40",
+     "side": "left"
+    },
+    {
+     "hash": "6c44b60c4112c5e0c8900d4e3d8f4afaf149997733f35f89d870a350a90b7afa",
+     "side": "left"
+    },
+    {
+     "hash": "205a129eb1fe37f094679e26346cda21caa4b74ca22e7f007b2f35f1567cf4cb",
+     "side": "right"
+    },
+    {
+     "hash": "10b0c3682b995cb44332a7b4c5f4ba3bced4794dde294f1dbc9dd593b880c3ef",
+     "side": "right"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 18.14,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -30.9,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 11.9,
+    "realized_pct": -34.4,
+    "ticker": "PATH"
+   },
+   "leaf": {
+    "anchor_price": "18.1400",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-21.4000",
+    "p5": "-43.4000",
+    "p50": "-3.5000",
+    "p75": "18.4000",
+    "p95": "64.3000",
+    "prob_positive": "45.3000",
+    "ticker": "PATH"
+   },
+   "leaf_hash": "5d35beceff7b4b5f5fe268781b68e8427ffec7d7d91fedfefb1de09c1ea53f8e",
+   "merkle_proof": [
+    {
+     "hash": "5d816605fc8357370d3d49aca37c2ce652581e16fb989a5027074fa45c64a0e9",
+     "side": "right"
+    },
+    {
+     "hash": "335d847e01b1327f7c21e06ee1defe907043a47d21856e4125432fe9d06e8a50",
+     "side": "left"
+    },
+    {
+     "hash": "fe21c2215cd49fd3f0624c9d9684eea0dd6854b538c8348fb75445ff09a646b6",
+     "side": "left"
+    },
+    {
+     "hash": "4104a1a9b00536e90e9359a2948db3f25809aa63b7d3fd5ca0e15f4ee0dfde22",
+     "side": "right"
+    },
+    {
+     "hash": "2d537ef7eec972ad4242b3e18c37c24806ebbf7bd15d3530781b1d38b06d3f3b",
+     "side": "right"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 179.92,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 1.48,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 183.84,
+    "realized_pct": 2.18,
+    "ticker": "PLTR"
+   },
+   "leaf": {
+    "anchor_price": "179.9200",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-16.3000",
+    "p5": "-36.9000",
+    "p50": "0.7000",
+    "p75": "21.3000",
+    "p95": "72.7000",
+    "prob_positive": "51.1000",
+    "ticker": "PLTR"
+   },
+   "leaf_hash": "de0124b24477ac3088afac1be4109f5840b7265ad525183b73d5cc4b67a2de46",
+   "merkle_proof": [
+    {
+     "hash": "de19f8689c876e7b751c94b852912c94fd36c0ea8e38fba4394a5aa3f8da2f69",
+     "side": "right"
+    },
+    {
+     "hash": "3c82a3f6d4424325e550c1d91391ece513e1309f0307c124807facbc8cc60e1a",
+     "side": "right"
+    },
+    {
+     "hash": "c6af520c723c75a7370b295ca35461e6f430aa9b13f964447b6c4d92fa76419c",
+     "side": "left"
+    },
+    {
+     "hash": "25386c92c549114d8110e807c07f4a3fd63e3bc02f7fc0be8be99bace8ad875c",
+     "side": "left"
+    },
+    {
+     "hash": "93025113b4f77c340394ec2c8c73ef477064f5422d67bf2c1fcc6903805f2dc1",
+     "side": "right"
+    },
+    {
+     "hash": "e1dc7918aada4bf2a2e44fe67c16640457798103e114637de62dde360c8ae8bb",
+     "side": "right"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 611.2885,
+    "anchor_drift_pct": -0.02,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 11.9,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 679.75,
+    "realized_pct": 11.2,
+    "ticker": "PWR"
+   },
+   "leaf": {
+    "anchor_price": "611.3900",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-13.7000",
+    "p5": "-30.8000",
+    "p50": "-0.7000",
+    "p75": "14.3000",
+    "p95": "42.6000",
+    "prob_positive": "48.6000",
+    "ticker": "PWR"
+   },
+   "leaf_hash": "d2fdb212eb9c8b8331f66e93b50e91872ad3dca5b24dc9e7581575061bcf7e7b",
+   "merkle_proof": [
+    {
+     "hash": "d29686e2313b6eb7c1056b1e2ca5fa908afb97b5ac7c6e1089ba6b7251119e96",
+     "side": "left"
+    },
+    {
+     "hash": "a2a49b7bd3de5f6be862ae7b2db0068afd1be13389010d3404dbefde79e703a2",
+     "side": "right"
+    },
+    {
+     "hash": "66653eccc6a0d3bfb65e1920da46ede487be856710e8b5badfb173507bcf420d",
+     "side": "left"
+    },
+    {
+     "hash": "65dedb47d2a1bf28b888bbd311a301b4a8b264c4bf9d55e749770ec061179f7e",
+     "side": "right"
+    },
+    {
+     "hash": "06f721bc05fd8cced0a58028fcb87236a48fad6e15df8f4d90aa3e1091ac4c79",
+     "side": "left"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 16.54,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -34.09,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 9.38,
+    "realized_pct": -43.29,
+    "ticker": "QBTS"
+   },
+   "leaf": {
+    "anchor_price": "16.5400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-33.4000",
+    "p5": "-58.2000",
+    "p50": "-9.2000",
+    "p75": "23.8000",
+    "p95": "97.1000",
+    "prob_positive": "41.5000",
+    "ticker": "QBTS"
+   },
+   "leaf_hash": "c65d811326c6e597021d8be10c1bb87d27ebfa817ec2e4acc892b2b1661f588e",
+   "merkle_proof": [
+    {
+     "hash": "c69217e4e26fdfab8a1a4e15121a244ff26d9eed61351a34bc0e6a5787ab6c83",
+     "side": "right"
+    },
+    {
+     "hash": "5d055a4ef5372494c61d321b7f64602b955f24798d1f3286a36470c12a179723",
+     "side": "right"
+    },
+    {
+     "hash": "2206e54e0a41e40798c46bb94a3efa13bb515cad2c3c8471547fd04ef967cbf4",
+     "side": "right"
+    },
+    {
+     "hash": "205a129eb1fe37f094679e26346cda21caa4b74ca22e7f007b2f35f1567cf4cb",
+     "side": "right"
+    },
+    {
+     "hash": "10b0c3682b995cb44332a7b4c5f4ba3bced4794dde294f1dbc9dd593b880c3ef",
+     "side": "right"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 164.8086,
+    "anchor_drift_pct": -1.08,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 1.14,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 165.6981,
+    "realized_pct": 0.54,
+    "ticker": "QCOM"
+   },
+   "leaf": {
+    "anchor_price": "166.6100",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-13.5000",
+    "p5": "-31.3000",
+    "p50": "-0.6000",
+    "p75": "14.2000",
+    "p95": "43.7000",
+    "prob_positive": "48.8000",
+    "ticker": "QCOM"
+   },
+   "leaf_hash": "167dcbccf2a558d38e274b88473e1a40092daacea82db326594861bbdc1f0129",
+   "merkle_proof": [
+    {
+     "hash": "17dda8b71803cec02b06a84444e898b83661cedcfc77bb753589a4ae3735a25f",
+     "side": "right"
+    },
+    {
+     "hash": "34aeaff7e235898c43333f88421c74c0687a5bbd828e65b66587d7d7f21f8001",
+     "side": "left"
+    },
+    {
+     "hash": "f49ec42f40156b3f05ce9a917bb0ef6a1717f1f0b0af49ea65bd8ce097a43e97",
+     "side": "right"
+    },
+    {
+     "hash": "06b5bb23a8faccfe1782a65cb7d1e0cc3544914dc28586d7b48aecc33b3ef73d",
+     "side": "left"
+    },
+    {
+     "hash": "c9b63fc17350fe21de77ed258c8d9cffa6421b21c8d61b86fc825bec2b8a77c8",
+     "side": "left"
+    },
+    {
+     "hash": "394e6e610801374f9b10621c58c97e7181a7ab43e68b19a7893fe42efdf7c0b8",
+     "side": "right"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 706.9236,
+    "anchor_drift_pct": -0.1,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -7.05,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 666.26,
+    "realized_pct": -5.75,
+    "ticker": "QQQ"
+   },
+   "leaf": {
+    "anchor_price": "707.6400",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-3.8000",
+    "p5": "-11.0000",
+    "p50": "1.3000",
+    "p75": "6.6000",
+    "p95": "15.3000",
+    "prob_positive": "56.5000",
+    "ticker": "QQQ"
+   },
+   "leaf_hash": "70b16d5a42824da208ca136f48613c7a7760b2c8b73b67d272ad8fd4fe04698b",
+   "merkle_proof": [
+    {
+     "hash": "7072c19c35939251b90517e25bedfa2dccaa4fe8277d3dbd4edfcd9d75a7c788",
+     "side": "left"
+    },
+    {
+     "hash": "dc4d36d43eada0349fe0c26c8e2d76cb9ca4ae6e0eccb0681c3a58d6a7757bc2",
+     "side": "right"
+    },
+    {
+     "hash": "0fa6fab79896e5d012bd55a46b6543bd76cdff97ddb7567189cc9b809f5b3e7e",
+     "side": "right"
+    },
+    {
+     "hash": "4ecfaae1540243b48f15d14b5ae55172a180358e3130c5ab56caa9b348f13e61",
+     "side": "left"
+    },
+    {
+     "hash": "ebddd3c84c5aa405bd662a5816ee159108a57d122130f0ceaf4897627f4fd767",
+     "side": "right"
+    },
+    {
+     "hash": "84c44ef78a6dacc73c2e7f7cbf51e11bbff4c6d0cc5e97105b161bc528faf02c",
+     "side": "left"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 14.99,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -24.49,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 10.36,
+    "realized_pct": -30.89,
+    "ticker": "RGTI"
+   },
+   "leaf": {
+    "anchor_price": "14.9900",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-30.9000",
+    "p5": "-56.1000",
+    "p50": "-6.4000",
+    "p75": "27.0000",
+    "p95": "125.0000",
+    "prob_positive": "44.0000",
+    "ticker": "RGTI"
+   },
+   "leaf_hash": "89a95ec6fe15ac9012b3699b363bf6cfd1dc2fc89bdb9053807c2507827615f8",
+   "merkle_proof": [
+    {
+     "hash": "890e23d9ec21e1a47206dcddc711f25b1eeec9f9f2e58c4517ad8a0caa328fc4",
+     "side": "left"
+    },
+    {
+     "hash": "3c810b4a128746dfcc5355c418d2c429260986c4b79d967590a7878d64a73cee",
+     "side": "right"
+    },
+    {
+     "hash": "c0a49057d8b8168260e1d1cc24ccc613722c95c3088500414b94e7d3cbc4d404",
+     "side": "left"
+    },
+    {
+     "hash": "6ddf92d76c04c4d1aba98b9d556f33a4c25f3733f359a33e5ff420028f141128",
+     "side": "left"
+    },
+    {
+     "hash": "eadcca1e1196a05452e4c6757e670b0450007b2d35cefe4a8daaabca4e3ef446",
+     "side": "right"
+    },
+    {
+     "hash": "f364a90b383c4de7637759d3d722db26993a2d790c246e60d9e7ae07810345f1",
+     "side": "right"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 62.54,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -8.16,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 58.56,
+    "realized_pct": -6.36,
+    "ticker": "RKLB"
+   },
+   "leaf": {
+    "anchor_price": "62.5400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.2000",
+    "p5": "-43.0000",
+    "p50": "1.8000",
+    "p75": "28.4000",
+    "p95": "99.1000",
+    "prob_positive": "52.2000",
+    "ticker": "RKLB"
+   },
+   "leaf_hash": "a610d99e8d797397985da468f3447e3eb76acc8d0e595875ee43e5ae8c0a45c0",
+   "merkle_proof": [
+    {
+     "hash": "a5f27477112f97065c777e88574ab70d60d30570e5c326db7cd54578b079fc47",
+     "side": "left"
+    },
+    {
+     "hash": "17b8154368791076f64349d66721a278f674a642f73ef55689a6840a25c63ee2",
+     "side": "right"
+    },
+    {
+     "hash": "a291edbcdd9a1ba743e20c5a3925125c46288470c0e0cf5954c6d01166b83f7a",
+     "side": "right"
+    },
+    {
+     "hash": "056d389d3ecb44c44c9849fac1c5d08f63a685772b1dcad5584a8b141b5d1999",
+     "side": "left"
+    },
+    {
+     "hash": "50420c043d74e8e07035f8efc67bf425c2ba0697119f8d6bada32ccc0a71a76c",
+     "side": "left"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 3.0,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 4.17,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 2.09,
+    "realized_pct": -30.33,
+    "ticker": "RXT"
+   },
+   "leaf": {
+    "anchor_price": "3.0000",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-62.5000",
+    "p5": "-85.4000",
+    "p50": "-34.5000",
+    "p75": "14.5000",
+    "p95": "194.3000",
+    "prob_positive": "30.2000",
+    "ticker": "RXT"
+   },
+   "leaf_hash": "32ad2b8856688ef89420aad84202ff9312ee592c28daf771b203f69ed2acf432",
+   "merkle_proof": [
+    {
+     "hash": "3204fc1542c80fa7e48939bf13d62a4316302e9bdd22706b4e698e0e84a25338",
+     "side": "left"
+    },
+    {
+     "hash": "bb39e7d57f189a2f3dfba4361588a7c2fa9dca7ca4dacd0fd1458e506da63992",
+     "side": "right"
+    },
+    {
+     "hash": "d54622e6be6d2754c71ffc8704ec78aedce943618baa4b73c6eff672e405ce47",
+     "side": "left"
+    },
+    {
+     "hash": "505db67f1fefbad4d4de77bc51765dfb0bca86c20af84441867ac4dcb0cc3c1b",
+     "side": "right"
+    },
+    {
+     "hash": "eb6d4dad99ccb1737d7b2951ed4b73e773879f55b0176a43d465c64118094793",
+     "side": "right"
+    },
+    {
+     "hash": "a8f4959993d2b68cff6045276dcba1b9a5f2572ed08bd6ffac255854c9034734",
+     "side": "right"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 4.69,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -39.98,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 2.59,
+    "realized_pct": -44.78,
+    "ticker": "SERV"
+   },
+   "leaf": {
+    "anchor_price": "4.6900",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-24.9000",
+    "p5": "-47.8000",
+    "p50": "-4.8000",
+    "p75": "20.5000",
+    "p95": "73.6000",
+    "prob_positive": "44.3000",
+    "ticker": "SERV"
+   },
+   "leaf_hash": "7fc3e8bc629930885a8b3b6314a791798699b035800221979b6d95b623ffa03e",
+   "merkle_proof": [
+    {
+     "hash": "803d28da889daa551fb3a61c0be0b2a21833dc4271117d0cf0b7f7ac079085b8",
+     "side": "right"
+    },
+    {
+     "hash": "74bd814bfaa5cc0fbcc7eddf63e17bee226e166ec0ac88579dd6b25667a67617",
+     "side": "right"
+    },
+    {
+     "hash": "a54486639f82ef08be77242f2dfe6144466be58ec0cdf26e392543e60bb96742",
+     "side": "right"
+    },
+    {
+     "hash": "a3fa7dcf54f7be56b3ede9413387716b1003418b0bb9bf45b7df4f1eaaa3fc15",
+     "side": "right"
+    },
+    {
+     "hash": "eadcca1e1196a05452e4c6757e670b0450007b2d35cefe4a8daaabca4e3ef446",
+     "side": "right"
+    },
+    {
+     "hash": "f364a90b383c4de7637759d3d722db26993a2d790c246e60d9e7ae07810345f1",
+     "side": "right"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 36.71,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -24.82,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 25.58,
+    "realized_pct": -30.32,
+    "ticker": "SMCI"
+   },
+   "leaf": {
+    "anchor_price": "36.7100",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-26.4000",
+    "p5": "-51.2000",
+    "p50": "-5.5000",
+    "p75": "21.6000",
+    "p95": "102.6000",
+    "prob_positive": "44.0000",
+    "ticker": "SMCI"
+   },
+   "leaf_hash": "f9c42a72e2d2ca3a006e8d1fc5c577d7b75e21acebaaf19b9a7351e1c328938e",
+   "merkle_proof": [
+    {
+     "hash": "f88d430d707951b88b5b6a0bf198a461269882b05e861fd744175278211d018f",
+     "side": "left"
+    },
+    {
+     "hash": "e47c503c1e8fd12d2c9c405647ae306f593f5dfbe70b5b58d67f534d664253a3",
+     "side": "left"
+    },
+    {
+     "hash": "a2eb745817811a084b26d611d5e075ef4d8c9060a11dbb61178289c6470076d4",
+     "side": "left"
+    },
+    {
+     "hash": "0934098a91aaf3f896ab17ba715e12d4ecdbba722c77e15de46c0b19df9d3494",
+     "side": "right"
+    },
+    {
+     "hash": "e2014af064c982c5615c868e33f7b8cd01af722f84fe810d28f44eb31295e617",
+     "side": "left"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 545.22,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -16.77,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 455.42,
+    "realized_pct": -16.47,
+    "ticker": "SMH"
+   },
+   "leaf": {
+    "anchor_price": "545.2200",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-11.1000",
+    "p5": "-25.9000",
+    "p50": "0.3000",
+    "p75": "13.2000",
+    "p95": "35.7000",
+    "prob_positive": "50.6000",
+    "ticker": "SMH"
+   },
+   "leaf_hash": "6e5fd8abefce3499a1d96b81a06b039456e4c3338563933cbbd6afb4447b951b",
+   "merkle_proof": [
+    {
+     "hash": "6fc6bd591ebbfef6e3a3edaf405fa028b0f8348be735b0567ac4914b360c18be",
+     "side": "right"
+    },
+    {
+     "hash": "226009a62d7d42d97fcc419bc69271744c76a4f82e5af1bff5960e2f95203246",
+     "side": "left"
+    },
+    {
+     "hash": "c160982a67be7740b87c60a64a50b8cd771ca4529d667879743e9f1c3273d5cd",
+     "side": "left"
+    },
+    {
+     "hash": "db9d3f14a4ed102bb4dec945525524a6aff1c65700872c9ce7f5edc0189a2743",
+     "side": "right"
+    },
+    {
+     "hash": "ebddd3c84c5aa405bd662a5816ee159108a57d122130f0ceaf4897627f4fd767",
+     "side": "right"
+    },
+    {
+     "hash": "84c44ef78a6dacc73c2e7f7cbf51e11bbff4c6d0cc5e97105b161bc528faf02c",
+     "side": "left"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 192.1087,
+    "anchor_drift_pct": -87.5,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": true,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -49.32,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": false,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 90.07,
+    "realized_pct": -53.12,
+    "ticker": "SNDK"
+   },
+   "leaf": {
+    "anchor_price": "1536.8700",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-23.1000",
+    "p5": "-44.6000",
+    "p50": "-3.8000",
+    "p75": "20.3000",
+    "p95": "67.1000",
+    "prob_positive": "45.4000",
+    "ticker": "SNDK"
+   },
+   "leaf_hash": "d914df8641b299491c9823c8a5629d70df507ea381726fab84e20ac7ced8dd9a",
+   "merkle_proof": [
+    {
+     "hash": "d9480b96a4c0eedf162ae5130f5f039142ef23fa6fdd4c730387f6e2c85dc09f",
+     "side": "right"
+    },
+    {
+     "hash": "796a45c130a287b68d34065d312a9d8c1feade0c6982c5ee54ac04f6254507c4",
+     "side": "left"
+    },
+    {
+     "hash": "ab063404b215cb67858e5087d577fe8d977615371fb4f3f7cdaf06caa37c6d75",
+     "side": "left"
+    },
+    {
+     "hash": "cf4c4003a6f563c92eeb0805b43f10e13bc8218b1f72b038f125a27175f40544",
+     "side": "left"
+    },
+    {
+     "hash": "06f721bc05fd8cced0a58028fcb87236a48fad6e15df8f4d90aa3e1091ac4c79",
+     "side": "left"
+    },
+    {
+     "hash": "ad6e89f535f8677400a2118a9281d93edd3c5f1c0c329ece4e62e7cddb605cc3",
+     "side": "left"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 319.8,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -4.48,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 298.75,
+    "realized_pct": -6.58,
+    "ticker": "SNOW"
+   },
+   "leaf": {
+    "anchor_price": "319.8000",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.8000",
+    "p5": "-42.3000",
+    "p50": "-2.1000",
+    "p75": "19.6000",
+    "p95": "66.2000",
+    "prob_positive": "47.2000",
+    "ticker": "SNOW"
+   },
+   "leaf_hash": "eb9f25cc3393aa1026eecf65f1d26c15c7d3dcca4b138068f608978f9a21e8d3",
+   "merkle_proof": [
+    {
+     "hash": "eb4febfaf1d45799190b5af551ed44ddd0646e22e20134c2e4654386ec20a3b8",
+     "side": "left"
+    },
+    {
+     "hash": "a6e4dbb25d4fbe23447c43deb27a973767af541b21ed8d7cf7d0cbd8330481cd",
+     "side": "left"
+    },
+    {
+     "hash": "e2601d59e1be5f2d5239862e4c08f812cbde52badb7252baaacfe09906277e27",
+     "side": "right"
+    },
+    {
+     "hash": "22eb5353b593431923467fe22c6762d3b76b4202ad61a4509db41b07c544c5d7",
+     "side": "right"
+    },
+    {
+     "hash": "9df5e8f5328ae607e27af97447330936ee3b0053ef2c3bc8c8ae61e31df80836",
+     "side": "right"
+    },
+    {
+     "hash": "1a01d00ecaaeed2509d8949aed088733736fb6bf169fcd5e1fb4e98cd23d7925",
+     "side": "left"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 414.82,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 8.72,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 427.35,
+    "realized_pct": 3.02,
+    "ticker": "SNPS"
+   },
+   "leaf": {
+    "anchor_price": "414.8200",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-25.8000",
+    "p5": "-50.1000",
+    "p50": "-5.7000",
+    "p75": "19.9000",
+    "p95": "78.3000",
+    "prob_positive": "43.4000",
+    "ticker": "SNPS"
+   },
+   "leaf_hash": "20492b60f391f4b3ea30e9a34ebb5c175910e5ebb95b2f0343f5f63e2749c40e",
+   "merkle_proof": [
+    {
+     "hash": "20e7058a5b837d71a6b6f5b6fb829be36a141004dba9274f79c89b485b3244a9",
+     "side": "right"
+    },
+    {
+     "hash": "7320862788fe5dc28ab9ca15df77134172d4519dace1f0b2f1d3fda82162f069",
+     "side": "left"
+    },
+    {
+     "hash": "3a6eacce9a12edfd1a0183c306db2cb9f1405a9c730cb1dd9dd0fb3f1816bf30",
+     "side": "right"
+    },
+    {
+     "hash": "557df43c7d7a4fb99be88b547000101ed102d3936b70e9bab2ad7063231a7a48",
+     "side": "left"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 6.85,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": true,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -52.98,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": false,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 3.18,
+    "realized_pct": -53.58,
+    "ticker": "SOUN"
+   },
+   "leaf": {
+    "anchor_price": "6.8500",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-13.9000",
+    "p5": "-30.6000",
+    "p50": "-0.6000",
+    "p75": "14.7000",
+    "p95": "42.3000",
+    "prob_positive": "48.7000",
+    "ticker": "SOUN"
+   },
+   "leaf_hash": "e37b0ecd880859e36b9b1079baabc0e34f200d12858aa35d42a2905bb63c934c",
+   "merkle_proof": [
+    {
+     "hash": "e3a3e289a9c7fc30316fdaa909aa3daba5976f1a915319c53e24b8105e9f07ad",
+     "side": "right"
+    },
+    {
+     "hash": "fbe976bfc8e73534f60f6b503cfa23fd914dd606015e4f0c565e99f171011e3f",
+     "side": "right"
+    },
+    {
+     "hash": "0e4857a77079629d008b904ddd07cba55e53624af9a1086236dd18ef59c69ecf",
+     "side": "left"
+    },
+    {
+     "hash": "4f52e563ae61828b71a1609a89a7ddda87220d707776043527f1487a611afba3",
+     "side": "right"
+    },
+    {
+     "hash": "859bbf3f0e5fe5eece4be72fd43b84a8ae622ddc624b355249c7668276d83254",
+     "side": "left"
+    },
+    {
+     "hash": "e1dc7918aada4bf2a2e44fe67c16640457798103e114637de62dde360c8ae8bb",
+     "side": "right"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 105.8453,
+    "anchor_drift_pct": -0.06,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -46.62,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 42.1,
+    "realized_pct": -60.22,
+    "ticker": "SOXL"
+   },
+   "leaf": {
+    "anchor_price": "105.9100",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-40.8000",
+    "p5": "-66.1000",
+    "p50": "-13.6000",
+    "p75": "26.1000",
+    "p95": "120.1000",
+    "prob_positive": "39.8000",
+    "ticker": "SOXL"
+   },
+   "leaf_hash": "53b9bc701b27bfadb3a78d2baf62cf39080fe0d2d0e937fec1a74efee8e93332",
+   "merkle_proof": [
+    {
+     "hash": "541e8d802137633a3953467dbd4fa48f3ac9df6270682af68cc325a7477da623",
+     "side": "right"
+    },
+    {
+     "hash": "886ff9c2086077fc2319637f3a53e093853f2c32fc73fd66b22adafcb2165958",
+     "side": "left"
+    },
+    {
+     "hash": "ccbe25d0f326f759b9d8936112db3e003fa0ec4962cca0bbd61d8d748e234d68",
+     "side": "right"
+    },
+    {
+     "hash": "6d9bd5f66d6e114f7efc1866a7c27ae1fba44bf5341f6e17c0bc3ba59d6df984",
+     "side": "left"
+    },
+    {
+     "hash": "9ec60dbf9fd4f9463584f5391a4f77fc9a80e44a31d349458d0a8bfb41500c99",
+     "side": "left"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 759.8956,
+    "anchor_drift_pct": -0.25,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -3.97,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 738.86,
+    "realized_pct": -2.77,
+    "ticker": "SPY"
+   },
+   "leaf": {
+    "anchor_price": "761.7800",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-1.9000",
+    "p5": "-6.5000",
+    "p50": "1.2000",
+    "p75": "4.4000",
+    "p95": "9.5000",
+    "prob_positive": "60.1000",
+    "ticker": "SPY"
+   },
+   "leaf_hash": "be2620f843e24b8892f4624cd36bc31248d66deb3867da9f2f146236bcef2980",
+   "merkle_proof": [
+    {
+     "hash": "bdc763b96767524d13441cf3beff012ce0e8a971444ca89c2d7a287b2256dd22",
+     "side": "left"
+    },
+    {
+     "hash": "7222b8a02b7b8a90e28ce525a53f0abbd012689969f5a629705471c3b0680e62",
+     "side": "left"
+    },
+    {
+     "hash": "a6bc12bc30580c76bcb425104bfee13c93778d44df5d0b9c40c9653c6bab49dc",
+     "side": "right"
+    },
+    {
+     "hash": "d5541576211e1f4f1f699a5304c573674190dca9d638e09517eb0d7a6a872307",
+     "side": "right"
+    },
+    {
+     "hash": "7edc0c2fcb2b64960fd12a23e489bb01853d7cbe83b0ce10accbcced225ba37d",
+     "side": "left"
+    },
+    {
+     "hash": "b4904a6ab5d97709bdb2e0e3655b27a18f8d979a6993de9c504af55b6cde14cb",
+     "side": "right"
+    },
+    {
+     "hash": "f5bb0e4c59a60d6cb89c365e821a12ccbef23edac5d93401e013c6901b22c876",
+     "side": "right"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 815.9735,
+    "anchor_drift_pct": -0.08,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -23.94,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 577.38,
+    "realized_pct": -29.24,
+    "ticker": "STX"
+   },
+   "leaf": {
+    "anchor_price": "816.6400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-24.6000",
+    "p5": "-46.3000",
+    "p50": "-5.3000",
+    "p75": "19.0000",
+    "p95": "67.1000",
+    "prob_positive": "43.6000",
+    "ticker": "STX"
+   },
+   "leaf_hash": "1a4992dc9959da62d498adbca0ea2829d73567d3663aba1d1a3cc587f0164981",
+   "merkle_proof": [
+    {
+     "hash": "1a1cd5c6185b04f2d8a3d584e3e7d3e7c391f3418c7a1a9dab8a99b27a430850",
+     "side": "left"
+    },
+    {
+     "hash": "b3d43f08c0ec98cbfbddc23be8f2ba8103cf34e8bafa9dbf70462feee864ddd3",
+     "side": "right"
+    },
+    {
+     "hash": "dd0f122ef14e7310fe2e6393996520dde799abf659879f825e8f99cf31316b15",
+     "side": "right"
+    },
+    {
+     "hash": "98e69643c6855a8e2591a4a5a7e0e6fa15f82640048bf8660f79fb73bce0034e",
+     "side": "right"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 38.22,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": 14.4,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 42.54,
+    "realized_pct": 11.3,
+    "ticker": "SYM"
+   },
+   "leaf": {
+    "anchor_price": "38.2200",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-20.2000",
+    "p5": "-41.6000",
+    "p50": "-3.1000",
+    "p75": "17.8000",
+    "p95": "61.0000",
+    "prob_positive": "45.6000",
+    "ticker": "SYM"
+   },
+   "leaf_hash": "a322e5584a225c8ee8c12cf7df1d45acad8a3b084803acfbc5a302dcd60785c7",
+   "merkle_proof": [
+    {
+     "hash": "a3c9024c4669eb02f0262c12780279d63079f84e815660cbcb948880b44ca293",
+     "side": "right"
+    },
+    {
+     "hash": "9f4fa050364b24001ba0694135c61fafa59b003cfa88c390f01ae5c66d7bbe81",
+     "side": "right"
+    },
+    {
+     "hash": "4a82c0f75d08254c83e2424cf1bd366eecc71484ff95b198059cdc8f3dc2a9d7",
+     "side": "left"
+    },
+    {
+     "hash": "e6004c904ed86f6db68873aabfedaadf014efd526d1aed58f32510da42356ac9",
+     "side": "right"
+    },
+    {
+     "hash": "50420c043d74e8e07035f8efc67bf425c2ba0697119f8d6bada32ccc0a71a76c",
+     "side": "left"
+    },
+    {
+     "hash": "28aeff78c8f6223d4ae178e9f11ad68b19a0e48e95d997aea58a5fee91035738",
+     "side": "left"
+    },
+    {
+     "hash": "95438955ff12bf13cd491b055176525e56c032b411cc526a4adacf0df25e140c",
+     "side": "left"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 14.4943,
+    "anchor_drift_pct": -10.97,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -13.54,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 12.14,
+    "realized_pct": -16.24,
+    "ticker": "TKAMY"
+   },
+   "leaf": {
+    "anchor_price": "16.2800",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-19.3000",
+    "p5": "-40.1000",
+    "p50": "-2.7000",
+    "p75": "17.4000",
+    "p95": "58.1000",
+    "prob_positive": "46.0000",
+    "ticker": "TKAMY"
+   },
+   "leaf_hash": "7c02265e606ac634809e4ab800e3e469be7dc950f0d3150dc4104a987fd6e6c3",
+   "merkle_proof": [
+    {
+     "hash": "7a39e7e7cf0600949e731e5a83dc605ba689d166c20a845ecf976a10edd89910",
+     "side": "left"
+    },
+    {
+     "hash": "f01eed40494fdc3ebcfbae51f709ce0875b66e13883302e8d299f3f3582b26dd",
+     "side": "left"
+    },
+    {
+     "hash": "bf29c3bb16375313bf9476c0d6f4547842c323e7c7f5837b7d60709e87b431a0",
+     "side": "left"
+    },
+    {
+     "hash": "57d6a53ea90ed282e6c4d4515497de6f8dc8a6ad29903c2e1379f792bd23e402",
+     "side": "right"
+    },
+    {
+     "hash": "deb59612d25fb9a07410bdb4f4b71344f04e0d586bcb81d65918692e8a59505b",
+     "side": "left"
+    },
+    {
+     "hash": "84c44ef78a6dacc73c2e7f7cbf51e11bbff4c6d0cc5e97105b161bc528faf02c",
+     "side": "left"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 199.06,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -23.47,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 141.4,
+    "realized_pct": -28.97,
+    "ticker": "TSEM"
+   },
+   "leaf": {
+    "anchor_price": "199.0600",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-26.3000",
+    "p5": "-49.6000",
+    "p50": "-5.5000",
+    "p75": "21.0000",
+    "p95": "76.9000",
+    "prob_positive": "43.9000",
+    "ticker": "TSEM"
+   },
+   "leaf_hash": "01af6a0fbabfd3bba77a13b3f824870c2c31484f235691835148f42c8be6eb82",
+   "merkle_proof": [
+    {
+     "hash": "00dea67ac26d7ae139d8e6888147e7f17d079f6a5bf9455ac69646488e351e6f",
+     "side": "left"
+    },
+    {
+     "hash": "8f4f26f07577ec2a32b14ed6136f9c9764afeebca512f272963619f9f8c8caad",
+     "side": "right"
+    },
+    {
+     "hash": "d29659c65313977e067634068c190cd781b93737fa2b640b9493681fc7f1698d",
+     "side": "right"
+    },
+    {
+     "hash": "4bd4669cf0f3a1cd7ca9f73609baf470989e35d9db5d7cf6d4961e790a665954",
+     "side": "right"
+    },
+    {
+     "hash": "9b29400be0f0b7bdf8a4648d524bef06adb49cb1f66b93a510c1ffea4501c556",
+     "side": "right"
+    },
+    {
+     "hash": "394e6e610801374f9b10621c58c97e7181a7ab43e68b19a7893fe42efdf7c0b8",
+     "side": "right"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 356.09,
+    "anchor_drift_pct": 0.0,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": false,
+    "below_p95": true,
+    "bias_vs_p50": 19.64,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 424.59,
+    "realized_pct": 19.24,
+    "ticker": "TSLA"
+   },
+   "leaf": {
+    "anchor_price": "356.0900",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-16.8000",
+    "p5": "-36.6000",
+    "p50": "-0.4000",
+    "p75": "19.2000",
+    "p95": "56.3000",
+    "prob_positive": "49.3000",
+    "ticker": "TSLA"
+   },
+   "leaf_hash": "64d894d9d4485582cdfcf3075b6bc226a0bcb9fa24a3acfef0da5bdccc1d6279",
+   "merkle_proof": [
+    {
+     "hash": "63b3efbca42a81f7de4cbd058571959eb77c6d6e7e8d8affef11d98ac596145e",
+     "side": "left"
+    },
+    {
+     "hash": "9bc74c5ea7416c9ae6d93e9a0441881eba52acc083dfcb29c9e879ba7956acc0",
+     "side": "left"
+    },
+    {
+     "hash": "904ba8f81fdfb1e4a3328d1dff2c356f004cf0798683850a30c8501e289807d0",
+     "side": "left"
+    },
+    {
+     "hash": "6dbddb7d7c814a8550620d77d5401e05ad2a7bda234a11e10d74632ca0686a5f",
+     "side": "right"
+    },
+    {
+     "hash": "b06bc169491b93d0f652ed6a58e3685371cef9dcc769d50418437a0242963a00",
+     "side": "left"
+    },
+    {
+     "hash": "1bd0a856c91b9abe7cc155f4b856b71dff5a0a37a0c596dc956c498ab1a7ab25",
+     "side": "right"
+    },
+    {
+     "hash": "1dc2f6902af6deef7655c2015675decee210ba9a3a3e416f209fb73bfc7a8dc6",
+     "side": "right"
+    },
+    {
+     "hash": "e75ef551ec874aea4ed88339593e5d48129b2af23a6657d66dccb803278b0fae",
+     "side": "left"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 411.5598,
+    "anchor_drift_pct": -0.59,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -12.04,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 369.4023,
+    "realized_pct": -10.24,
+    "ticker": "TSM"
+   },
+   "leaf": {
+    "anchor_price": "414.0000",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-7.3000",
+    "p5": "-19.5000",
+    "p50": "1.8000",
+    "p75": "11.7000",
+    "p95": "28.6000",
+    "prob_positive": "55.2000",
+    "ticker": "TSM"
+   },
+   "leaf_hash": "ef82505126401f8d2fdef21c8e8024326148bb79665e8027a83af4c3fcb27782",
+   "merkle_proof": [
+    {
+     "hash": "efae9c15232bf79a2fcf90d7176938857b673f4d511dbf2ee5e71cc0005477cb",
+     "side": "right"
+    },
+    {
+     "hash": "5144ab59ebefea192cd588de234a6e4e2e82636f7c9319e82295f12c1370e193",
+     "side": "right"
+    },
+    {
+     "hash": "397f1d823f207c7cbc530d64122257e2347be8a8753c5342babc40fede310015",
+     "side": "left"
+    },
+    {
+     "hash": "792ea7995f211eb7454c5a46a54fe7b8b1d9ffbb71f629cea4d71ec03faeff89",
+     "side": "right"
+    },
+    {
+     "hash": "424a5592bbb915b42c58d0d2e917242889d47f3fdf976b29d8000d058a60f372",
+     "side": "left"
+    },
+    {
+     "hash": "1a01d00ecaaeed2509d8949aed088733736fb6bf169fcd5e1fb4e98cd23d7925",
+     "side": "left"
+    },
+    {
+     "hash": "7358cd44b299266f04f98600114932b428da5b9a86f57a42ca1dbfed02dcf2cd",
+     "side": "left"
+    },
+    {
+     "hash": "68ff0e5f037e39718fbbf06b984cd714f05f65a9026724de806c42e5c3e08254",
+     "side": "right"
+    },
+    {
+     "hash": "1e31f0832fc82baa9c0c07888c20f1011f20600bed24cf8548052c397b091e7b",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 252.0664,
+    "anchor_drift_pct": -0.5,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": false,
+    "below_p75": false,
+    "below_p95": true,
+    "bias_vs_p50": 12.91,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 284.85,
+    "realized_pct": 13.01,
+    "ticker": "TXN"
+   },
+   "leaf": {
+    "anchor_price": "253.3400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-10.0000",
+    "p5": "-23.8000",
+    "p50": "0.1000",
+    "p75": "11.2000",
+    "p95": "31.3000",
+    "prob_positive": "50.1000",
+    "ticker": "TXN"
+   },
+   "leaf_hash": "27ede2886eef702118b710205c25a6d3c9a8c2d87b7c527f70d10a08170503cc",
+   "merkle_proof": [
+    {
+     "hash": "2852b60be220bed6715097132cea56f207a71b44b971a74f2ab8c82883a528b9",
+     "side": "right"
+    },
+    {
+     "hash": "823c85593e743658080d0e6c34986e73c17d2a319ef951b883463dad8db3be25",
+     "side": "left"
+    },
+    {
+     "hash": "723f09b43e24af400d95a0e920efc0cf094988358611af7879ad85fd03b93dd4",
+     "side": "left"
+    },
+    {
+     "hash": "6ed5677f4b869c99153393f9ff4b24cf07a017c7115a9f12284b4d8983311214",
+     "side": "right"
+    },
+    {
+     "hash": "8ee9380b5db01c8164bdc3c3e49d9a53439f1b618af47b584e949429bfd3890c",
+     "side": "left"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 255.7555,
+    "anchor_drift_pct": -0.08,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -20.24,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 202.97,
+    "realized_pct": -20.64,
+    "ticker": "VRT"
+   },
+   "leaf": {
+    "anchor_price": "255.9700",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-15.1000",
+    "p5": "-33.6000",
+    "p50": "-0.4000",
+    "p75": "16.8000",
+    "p95": "49.3000",
+    "prob_positive": "49.3000",
+    "ticker": "VRT"
+   },
+   "leaf_hash": "0845905d16ea0da6255142fdde3b5c35f1177a66c11db0f1769986e45706c9f7",
+   "merkle_proof": [
+    {
+     "hash": "08e9ac9cc05f7592dc38b9fcfa443e5fbeb8a8691c9210822f4a2c8548edcef1",
+     "side": "right"
+    },
+    {
+     "hash": "5de26a62c78ba77d710baf6992087a95eb377a48e98e2ba563a543a755350898",
+     "side": "left"
+    },
+    {
+     "hash": "3b7c634d8f50d796889d5c3ec776b081616e5646d309d28f93eb6dd5e709d520",
+     "side": "right"
+    },
+    {
+     "hash": "a3d8d6df9d60e7980231fdb84099442ca6fb33de37e3f08d02d14b1bf912f64d",
+     "side": "left"
+    },
+    {
+     "hash": "9b29400be0f0b7bdf8a4648d524bef06adb49cb1f66b93a510c1ffea4501c556",
+     "side": "right"
+    },
+    {
+     "hash": "394e6e610801374f9b10621c58c97e7181a7ab43e68b19a7893fe42efdf7c0b8",
+     "side": "right"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 137.8548,
+    "anchor_drift_pct": -0.16,
+    "asof": "2026-09-02",
+    "below_p25": false,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -3.39,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 134.14,
+    "realized_pct": -2.69,
+    "ticker": "VST"
+   },
+   "leaf": {
+    "anchor_price": "138.0800",
+    "asof": "2026-09-02",
+    "domain_severity": "green",
+    "horizon": "3m",
+    "in_domain": "true",
+    "p25": "-8.3000",
+    "p5": "-20.6000",
+    "p50": "0.7000",
+    "p75": "10.7000",
+    "p95": "27.7000",
+    "prob_positive": "52.0000",
+    "ticker": "VST"
+   },
+   "leaf_hash": "1e656490c0e431afc8a7bd372d9ee3873d8b7f3299562d1b38e77c61c389b2a6",
+   "merkle_proof": [
+    {
+     "hash": "1d1fc398a5aa4fad83413b7d468023558233efafe46892102190f1f9a056e426",
+     "side": "left"
+    },
+    {
+     "hash": "d0a75a4e944636916c35a606dbd124aefbf39524ccbba13eb32fb4e08d9adcf3",
+     "side": "right"
+    },
+    {
+     "hash": "3a6eacce9a12edfd1a0183c306db2cb9f1405a9c730cb1dd9dd0fb3f1816bf30",
+     "side": "right"
+    },
+    {
+     "hash": "557df43c7d7a4fb99be88b547000101ed102d3936b70e9bab2ad7063231a7a48",
+     "side": "left"
+    },
+    {
+     "hash": "4ff0d24c2c35e1eeb0fed6a5eb80f41043936758b8e52a453871ce033697e7be",
+     "side": "right"
+    },
+    {
+     "hash": "bcc9ca8a704eae9ca92578b6c62c78fac3a76eb0502b33259ace58a46dd3121f",
+     "side": "left"
+    },
+    {
+     "hash": "0abc7c4795d85b21fa9c9e7e8464b3f657fc2bc80a8869eeb8524580e16399cd",
+     "side": "right"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "grade": {
+    "anchor_bar_price": 450.049,
+    "anchor_drift_pct": -0.09,
+    "asof": "2026-09-02",
+    "below_p25": true,
+    "below_p5": false,
+    "below_p50": true,
+    "below_p75": true,
+    "below_p95": true,
+    "bias_vs_p50": -22.63,
+    "grade_status": "graded",
+    "horizon": "3m",
+    "in_band": true,
+    "maturity_date": "2026-12-02",
+    "price_at_maturity": 323.0209,
+    "realized_pct": -28.23,
+    "ticker": "WDC"
+   },
+   "leaf": {
+    "anchor_price": "450.4400",
+    "asof": "2026-09-02",
+    "domain_severity": "red",
+    "horizon": "3m",
+    "in_domain": "false",
+    "p25": "-25.8000",
+    "p5": "-47.7000",
+    "p50": "-5.6000",
+    "p75": "20.1000",
+    "p95": "70.2000",
+    "prob_positive": "43.5000",
+    "ticker": "WDC"
+   },
+   "leaf_hash": "4c4201be803115df08d6ea67ccc90c1058ec442c254def49ebe2c497caad0bd2",
+   "merkle_proof": [
+    {
+     "hash": "4c4342826619dfa3a2f077a81f9478330051b0e6fb1aadbb95a44ef31f1650ac",
+     "side": "right"
+    },
+    {
+     "hash": "3a24fff8ed2eb0cbfb631bce2342b16daf49414667ab18a522c35a875e7cb48b",
+     "side": "left"
+    },
+    {
+     "hash": "964852c3cb4a12bf48bbc7ff9f57825bd7410ce433c89d321de2ac247e3860d5",
+     "side": "left"
+    },
+    {
+     "hash": "e0226f9d0b150c7ed3859856bde44431997204fd29c889c993f89b459c8973e9",
+     "side": "left"
+    },
+    {
+     "hash": "5af8cfde95ff0212e71cea8b821ab9ffd22d4bc56e72d9f807066ecefaa5fe69",
+     "side": "right"
+    },
+    {
+     "hash": "d53e696c7f9494465575e4a267a9df0cb18203dc650395cff28b093708d81152",
+     "side": "left"
+    },
+    {
+     "hash": "688505097c8744c9c2a074da08e3544ae204f6fe7e3f1ad4aa74e603a3fc1d84",
+     "side": "left"
+    },
+    {
+     "hash": "ad03bc05f66b8f82abf21fb81a97493bb2b96f1adc598399f0d66633d9c5024e",
+     "side": "right"
+    },
+    {
+     "hash": "153855bb896d00933dfbf7566e9efbffcdd77a0dc9d1310b354a8ef4b02837eb",
+     "side": "right"
+    }
+   ]
+  }
+ ],
+ "rollup": {
+  "caveat": "one cohort = ONE market draw; the names are cross-correlated, so n_effective is far below n_graded. Judge calibration across cohorts, not within one.",
+  "coverage_p5_p95": {
+   "in_band": 78,
+   "n": 80,
+   "nominal_pct": 90.0,
+   "pct": 97.5,
+   "wilson_95_ci_pct": [
+    91.3,
+    99.3
+   ]
+  },
+  "median_bias_vs_p50_pp": -14.57,
+  "n_graded": 80,
+  "n_revealed": 80,
+  "n_unresolved": 0,
+  "rank_histogram": {
+   "at_or_above_p95": {
+    "count": 0,
+    "nominal_pct": 5.0,
+    "pct": 0.0
+   },
+   "below_p5": {
+    "count": 2,
+    "nominal_pct": 5.0,
+    "pct": 2.5
+   },
+   "p25_p50": {
+    "count": 25,
+    "nominal_pct": 25.0,
+    "pct": 31.2
+   },
+   "p50_p75": {
+    "count": 15,
+    "nominal_pct": 25.0,
+    "pct": 18.8
+   },
+   "p5_p25": {
+    "count": 35,
+    "nominal_pct": 20.0,
+    "pct": 43.8
+   },
+   "p75_p95": {
+    "count": 3,
+    "nominal_pct": 20.0,
+    "pct": 3.8
+   }
+  }
+ },
+ "schema": "sigma-public-reveal-1"
+}
