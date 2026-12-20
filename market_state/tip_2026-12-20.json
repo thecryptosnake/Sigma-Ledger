@@ -1,0 +1,16 @@
+{
+ "anchor": {
+  "method": "opentimestamps-bitcoin",
+  "note": "run ots stamp on MARKET_STATE_TIP.txt",
+  "ots_file": null,
+  "status": "unanchored"
+ },
+ "artifact_sha256": "6c106f5e578da79201870d761e4f8856bb2a5f26d4177649eab00fd555c588ad",
+ "asof": "2026-12-20",
+ "constants_version": "ms-2",
+ "feed": "market_state",
+ "n_rows": 49,
+ "schema": "sigma-market-state-tip-1",
+ "tip_sha256": "2226fe80b123fc68ffbcf9e5ef66de7eb76a83fdeff24509de4361aeb35c2f8c",
+ "written_at_utc": "2026-12-20T01:30:06+00:00"
+}
