@@ -1,0 +1,13 @@
+Sigma public validation ledger -- forecast commitment
+asof:            2027-01-02
+chain_index:     22
+prev_commitment: ac56db5f3a23e86518065153a2699d4431c0f5853c468008e81378fa937abb1a
+merkle_root:     898eddf4a485bf4275baa5852daaa8d491fc0dbaceae16ed8d97dfd0abf143c3
+n_leaves:        400
+sealed_at_utc:   2027-01-02T01:34:51.653780+00:00
+anchor_gap_days: 0   (proof date = anchor date, NOT asof)
+
+This Merkle root commits to the engine-free forecast set sealed
+privately on the above date. Anchor this file with OpenTimestamps
+(Bitcoin) to prove it existed at that time; reveal individual
+forecasts with Merkle membership proofs as they are graded.
